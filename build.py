@@ -119,15 +119,15 @@ SERVICES = [
          ("What happens when the AI is unsure?", "Uncertain cases go to an exception queue where a person decides. Their decisions can be used to improve the automation over time."),
          ("How do we measure success?", "We agree on a baseline before we start, such as hours per week or processing time, and report against it after launch.")],
     usecase="facility-management"),
-  dict(slug="web-applications", icon="web", name="Custom web applications",
-    title="Custom Web Application Development with AI",
-    meta="Custom web apps, portals and SaaS products with AI built in. React, Next.js and Python, delivered fast, accessible and maintainable.",
-    h1="Web applications with AI built in.",
-    lede="Portals, internal tools and SaaS products, designed around your users and delivered as fast, accessible web apps your team can maintain.",
-    short="Portals, internal tools and SaaS products with AI built in, delivered as fast, maintainable web apps.",
+  dict(slug="custom-software", icon="web", name="Custom software",
+    title="Custom Software Development with AI",
+    meta="Custom software, portals and SaaS products with AI built in. React, Next.js and Python, delivered fast, accessible and maintainable.",
+    h1="Custom software with AI built in.",
+    lede="Portals, internal tools and SaaS products, designed around your users and delivered as fast, accessible software your team can maintain.",
+    short="Portals, internal tools and SaaS products with AI built in, delivered as fast, maintainable software.",
     chips=["React / Next.js", "APIs", "Cloud native"],
     facts=[("Typical MVP", "6–12 weeks"), ("Frontend", "React, Next.js, TypeScript"), ("Backend", "Node.js, Python, PostgreSQL"), ("Hosting", "AWS, Azure, GCP")],
-    intro=["Off-the-shelf software rarely fits how your business actually works. A custom web application can match your process exactly, connect to your existing systems and include AI features where they add real value.",
+    intro=["Off-the-shelf software rarely fits how your business actually works. Custom software can match your process exactly, connect to your existing systems and include AI features where they add real value.",
            "We take a product from first concept through design, development and launch, with automated tests, CI/CD and documentation so your team or ours can keep improving it."],
     deliver=[("Product discovery", "User interviews, scope and a clickable prototype before development starts."),
              ("UX/UI design", "Clean, accessible interfaces that follow WCAG and your brand."),
@@ -139,7 +139,7 @@ SERVICES = [
               ("Internal tools", "Replace spreadsheets with a proper app for planning or approvals."),
               ("SaaS MVP", "Launch a new AI product to your first customers."),
               ("Customer portal", "Let customers track orders, tickets and invoices online.")],
-    faq=[("How long does it take to build a web application?", "A focused MVP usually takes 6 to 12 weeks. We deliver in two-week sprints so you see working software early and can adjust priorities."),
+    faq=[("How long does it take to build custom software?", "A focused MVP usually takes 6 to 12 weeks. We deliver in two-week sprints so you see working software early and can adjust priorities."),
          ("Who owns the code?", "You do. All source code, designs and documentation are transferred to you."),
          ("Can you take over an existing application?", "Yes. We start with a code and architecture review, then stabilise and extend the application."),
          ("Do you provide support after launch?", "Yes. We offer maintenance and further development packages with agreed response times.")],
@@ -158,7 +158,7 @@ SERVICES = [
              ("Inspection & audit apps", "Digital checklists with photo evidence and automatic PDF reports."),
              ("Offline sync", "Reliable offline mode that syncs as soon as a connection is available."),
              ("AI on the device", "Voice-to-text reports, photo classification and damage detection."),
-             ("Back-office web app", "Planning, dispatch and reporting for the office team."),
+             ("Back-office software", "Planning, dispatch and reporting for the office team."),
              ("App store release", "Publishing, updates and device management for your company.")],
     examples=[("Maintenance", "Technicians close jobs on site with photos and signatures."),
               ("Facility rounds", "Guided inspection rounds with automatic defect tickets."),
@@ -258,7 +258,7 @@ INDUSTRIES = [
   dict(slug="real-estate", name="Real estate & facilities",
     icon=IND_ICON('<path d="M4 21V5l8-3v19M12 9h8v12M7.5 8h1M7.5 12h1M7.5 16h1M15.5 13h1M15.5 17h1M2 21h20"/>'),
     line="Tickets, assets, inspections and service partners under one roof.",
-    links=[("Facility management demo", "use-cases/facility-management.html"), ("Custom web apps", "services/web-applications.html")]),
+    links=[("Facility management demo", "use-cases/facility-management.html"), ("Custom software", "services/custom-software.html")]),
   dict(slug="professional-services", name="Professional services",
     icon=IND_ICON('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>'),
     line="Documents, knowledge and client requests answered in minutes, not days.",
@@ -282,21 +282,21 @@ UC = {u["slug"]: u for u in USE_CASES}
 GCC = ["United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Bahrain", "Oman"]
 SEO = {
   "home": ("SDA AI Services | AI Automation & Software in Dubai, UAE",
-           "Dubai-based AI agency building AI agents, workflow automation and custom web and mobile apps for companies in the UAE and GCC. Free pilot project."),
+           "Dubai-based AI agency building AI agents, workflow automation and custom software and mobile apps for companies in the UAE and GCC. Free pilot project."),
   "services": ("AI Development Services in Dubai, UAE | SDA AI Services",
-               "AI agents, workflow automation, web and mobile apps, data management and SAP integration for UAE and GCC companies. From prototype to production."),
+               "AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for UAE and GCC companies. From prototype to production."),
   "use-cases": ("AI Software Demos: Try {n} Live Use Cases | SDA AI Services",
                 "Try {n} interactive demos of AI business software: workflows, field service, HR, real estate, freight forwarding, construction, dashboards and more."),
   "pricing": ("AI Development Pricing in the UAE (AED) | SDA AI Services",
-              "Free pilot project and unlimited revisions. Typical UAE prices in AED for AI agents, workflow automation, dashboards, web and mobile apps."),
+              "Free pilot project and unlimited revisions. Typical UAE prices in AED for AI agents, workflow automation, dashboards, custom software and mobile apps."),
   "contact": ("Contact SDA AI Services | AI Agency in Dubai",
               "Talk to our Dubai team about your AI, automation, web or app project. We reply within one business day with first ideas and a free pilot proposal."),
   "ai-agents": ("AI Agent Development in Dubai | SDA AI Services",
                 "Custom AI agents and chatbots for UAE businesses: answers from your documents, actions in your systems, on WhatsApp, web and voice. Free pilot."),
   "workflow-automation": ("AI Workflow Automation in Dubai, UAE | SDA AI Services",
                           "Automate approvals, invoices, documents and reporting with AI. End-to-end process automation for UAE and GCC companies, with a free pilot."),
-  "web-applications": ("Custom Web App Development Dubai | SDA AI Services",
-                       "Custom web applications, portals and SaaS products with AI built in, for companies in Dubai, the UAE and GCC. Fixed prices and a free pilot."),
+  "custom-software": ("Custom Software Development Dubai | SDA AI Services",
+                       "Custom software, portals and SaaS products with AI built in, for companies in Dubai, the UAE and GCC. Fixed prices and a free pilot."),
   "mobile-apps": ("Mobile App Development in Dubai | SDA AI Services",
                   "iOS, Android and offline field service apps for UAE teams: photos, GPS, signatures and checklists synced to your back office. Free pilot."),
   "data-management": ("Data Management & AI Dashboards Dubai | SDA AI Services",
@@ -496,14 +496,14 @@ ORG_LD = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id
           "legalName": "SDA SERVICES L.L.C-FZ",
           "url": SITE_URL + "/", "email": EMAIL,
           "logo": {"@type": "ImageObject", "url": SITE_URL + "/assets/brand/logo.png"}, "image": OG_IMAGE,
-          "description": "Dubai-based AI agency: AI agents, workflow automation, custom web and mobile apps, data management and SAP integration for companies in the UAE and GCC.",
+          "description": "Dubai-based AI agency: AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC.",
           "address": {"@type": "PostalAddress", "streetAddress": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba",
                       "addressLocality": "Dubai", "addressRegion": "Dubai", "addressCountry": "AE"},
           "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}],
           "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "areaServed": ["AE", "SA", "QA", "KW", "BH", "OM"], "availableLanguage": ["English", "Arabic"]}],
           "areaServed": [{"@type": "Country", "name": c} for c in GCC],
           "knowsLanguage": ["en", "ar"], "priceRange": "AED 10,900+",
-          "knowsAbout": ["AI agents", "Workflow automation", "Custom web applications", "Mobile apps", "Data management", "SAP integration"]}
+          "knowsAbout": ["AI agents", "Workflow automation", "Custom software", "Mobile apps", "Data management", "SAP integration"]}
 if PHONE or WHATSAPP:
     # no landline yet: the WhatsApp business number doubles as the phone number in the structured data (same number as in directory listings)
     _tel = PHONE.replace(" ", "") if PHONE else "+" + WHATSAPP
@@ -526,7 +526,7 @@ VIS = {
     <div class="typing-dots"><i></i><i></i><i></i></div></div>''',
   "workflow-automation": '<div aria-hidden="true"><div class="flowv"><span>' + _I('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>') + '</span><span>' + _I('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/>') + '</span><span>' + _I('<path d="M20 6 9 17l-5-5"/>') + '</span><span>' + _I('<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/>') + '</span><i class="pulse"></i></div><div class="flowv-l"><span>Email</span><span>Extract</span><span>Approve</span><span>ERP</span></div></div>',
   "data-management": '<div class="dedupe" aria-hidden="true"><span><s>NORDWERK METALS GMBH</s></span><span><s>Nordwerk Metal</s></span><span class="keep">Nordwerk Metals</span></div>',
-  "web-applications": '<div class="appv" aria-hidden="true"><div class="appv-bar"><i></i><i></i><i></i><span>portal.yourcompany.com</span></div><div class="appv-bd"><div class="appv-nav"><b class="on">Orders</b><b>Invoices</b><b>Support</b></div><div class="appv-main"><div class="appv-h"><span>Your orders</span><em>+ New request</em></div><div class="appv-row"><span><b>#4471</b> 40 units</span><i class="st ok">Shipped</i></div><div class="appv-row"><span><b>#4468</b> 12 units</span><i class="st">Delivered</i></div><div class="appv-row"><span><b>#4502</b> Quote ready</span><i class="st act">Approve</i></div></div></div></div>',
+  "custom-software": '<div class="appv" aria-hidden="true"><div class="appv-bar"><i></i><i></i><i></i><span>portal.yourcompany.com</span></div><div class="appv-bd"><div class="appv-nav"><b class="on">Orders</b><b>Invoices</b><b>Support</b></div><div class="appv-main"><div class="appv-h"><span>Your orders</span><em>+ New request</em></div><div class="appv-row"><span><b>#4471</b> 40 units</span><i class="st ok">Shipped</i></div><div class="appv-row"><span><b>#4468</b> 12 units</span><i class="st">Delivered</i></div><div class="appv-row"><span><b>#4502</b> Quote ready</span><i class="st act">Approve</i></div></div></div></div>',
   "mobile-apps": '<div class="phonev" aria-hidden="true"><span class="ok"><i></i>Photo added</span><span class="ok"><i></i>GPS confirmed</span><span class="ok"><i></i>Checklist done</span><span><i></i>Customer signature</span></div>',
   "sap-integration": '''<svg class="hubv" viewBox="0 0 300 110" aria-hidden="true">
     <defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" style="stop-color:var(--teal-glow)"/><stop offset="1" style="stop-color:var(--coral-glow)"/></linearGradient></defs>
@@ -855,7 +855,7 @@ PRICES = [
   ("ai-agents", "13,900", "per agent, fixed price", ["Chat, WhatsApp or voice", "Answers from your documents", "Actions in your systems", "Guardrails and human approval"]),
   ("workflow-automation", "11,900", "per process, fixed price", ["Emails, documents, approvals", "Connected to ERP, CRM or email", "Exception queue for your team", "Dashboard of time saved"]),
   ("data-management", "10,900", "per dashboard or data project", ["KPI dashboards, live data", "Data from ERP, Excel and tools", "Clean master data", "Alerts and reports"]),
-  ("web-applications", "11,900", "one-time, fixed price", ["Portals and internal tools", "Roles and permissions", "Built only for your company", "Integrations to your systems"]),
+  ("custom-software", "11,900", "one-time, fixed price", ["Portals and internal tools", "Roles and permissions", "Built only for your company", "Integrations to your systems"]),
   ("mobile-apps", "11,900", "one-time, fixed price", ["iOS and Android", "Photos, GPS and signatures", "Works offline in the field", "Synced to your back office"]),
   ("sap-integration", None, "priced after the free discovery call", ["SAP and other ERP systems", "APIs and data pipelines", "Single sign-on", "Secure, monitored interfaces"]),
 ]
@@ -1080,7 +1080,7 @@ def about():
 <section class="block" style="padding-top:48px"><div class="wrap two">
   <h2>Who we are</h2>
   <div class="prose"><p>SDA stands for <b>Software, Development, Applications &amp; AI Services</b>. Behind the name is a team with more than ten years of experience in enterprise software, including large SAP projects for international companies, and more than 25 delivered projects.</p>
-  <p>That background shapes how we build AI. We think about security, compliance, integration and change management from the first day, because we know what it takes for software to run in a real company, with real users and real data. Today we focus entirely on AI: agents and assistants, workflow automation, custom web and mobile apps, data and dashboards, and integration with SAP and other core systems.</p></div>
+  <p>That background shapes how we build AI. We think about security, compliance, integration and change management from the first day, because we know what it takes for software to run in a real company, with real users and real data. Today we focus entirely on AI: agents and assistants, workflow automation, custom software and mobile apps, data and dashboards, and integration with SAP and other core systems.</p></div>
 </div></section>
 
 <section class="block" style="padding-top:0"><div class="wrap">
@@ -1338,6 +1338,9 @@ def main():
     urls = "".join(f"  <url><loc>{abs_url(p)}</loc><lastmod>{lm[p]['date']}</lastmod><priority>{prio(p)}</priority></url>\n" for p in pages if p not in ("404.html", "thanks.html", "meet.html"))
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     shutil.copy(ROOT / "src" / "_headers", OUT / "_headers")
+    # 301 redirects for renamed pages (e.g. web-applications -> custom-software)
+    if (ROOT / "src" / "_redirects").exists():
+        shutil.copy(ROOT / "src" / "_redirects", OUT / "_redirects")
     # /favicon.ico for crawlers and tools that request it directly instead of reading the <link rel="icon"> tags
     if (ROOT / "src" / "assets" / "brand" / "favicon.ico").exists():
         shutil.copy(ROOT / "src" / "assets" / "brand" / "favicon.ico", OUT / "favicon.ico")
@@ -1345,7 +1348,7 @@ def main():
     # llms.txt: plain-language map of the site for AI search engines (ChatGPT, Perplexity, Gemini, Claude)
     sec = lambda items: "".join(f"- [{n}]({u}): {d}\n" for n, u, d in items)
     llms = (f"# {BRAND}\n\n> Dubai-based AI agency (SDA SERVICES L.L.C-FZ, Meydan, Dubai, UAE). SDA stands for Software, Development, Applications & AI Services. "
-            "We build AI agents, workflow automation, custom web and mobile apps, data management and SAP integration for companies in the UAE and GCC. "
+            "We build AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC. "
             "Every project starts with a free pilot; prices are fixed, in AED, with no per-user fees. Languages: English and Arabic.\n\n"
             f"Contact: {EMAIL}{(' · WhatsApp ' + WHATSAPP_DISPLAY) if WHATSAPP else ''} · {abs_url('contact.html')}\n"
             + (f"Company: SDA SERVICES L.L.C-FZ, trade licence no. {LICENSE_NO}, formation no. {FORMATION_NO}\n" if LICENSE_NO else "") + "\n"

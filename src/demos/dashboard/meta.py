@@ -11,5 +11,5 @@ USE_CASE = dict(slug="dashboard", name="Management dashboard", label="Management
     how=[("Filter and spot the gap", "Switch the period, region or product line. Every tile and chart updates, and anomalies are flagged automatically."),
          ("Drill in and ask why", "Click the weakest bar to see the customers and orders behind it, then let AI summarise what changed and why."),
          ("Report and schedule", "Export the current view as a PDF to the document archive or schedule it as a weekly or monthly e-mail.")],
-    services=["data-management", "web-applications", "ai-agents"],
+    services=["data-management", "custom-software", "ai-agents"],
     cta="Want this dashboard with your numbers?")

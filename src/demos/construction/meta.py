@@ -11,5 +11,5 @@ USE_CASE = dict(slug="construction", name="Construction & fit-out", label="Const
     how=[("Report from site", "The site engineer dictates a short note on the phone. AI turns it into a structured daily report with manpower by trade, work done, delays and the heat-stress reminder, and pins snags with photos on the floor plan."),
          ("Subcontractors close the loop", "Each subcontractor sees only its own snags and requests, uploads after-photos, sends quotes and submits progress claims. The engineer verifies the fix on site and closes or rejects it."),
          ("Control every project", "The project manager approves quotes and payment certificates with 10% retention, tracks landlord NOCs, civil defence inspections and permit expiry, and sees progress, programme and budget vs committed for every project.")],
-    services=["mobile-apps", "workflow-automation", "web-applications"],
+    services=["mobile-apps", "workflow-automation", "custom-software"],
     cta="Want this for your projects?")

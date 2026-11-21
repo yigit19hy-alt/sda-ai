@@ -11,5 +11,5 @@ USE_CASE = dict(slug="freight-forwarding", name="Freight forwarding & customs", 
     how=[("Import the documents", "Drop the commercial invoice, packing list, B/L and certificate of origin. AI extracts shipper, consignee, HS codes, weights and containers into a new shipment and flags mismatches for a person to confirm."),
          ("Clear customs", "Operations drafts the declaration with a duty estimate, the customs broker reviews and submits it, and answers customs queries with the right documents attached."),
          ("Update and deliver", "Send the importer a status update in English and Arabic, assign a truck from port to warehouse and capture proof of delivery. Importers follow everything in their own portal.")],
-    services=["ai-agents", "workflow-automation", "web-applications"],
+    services=["ai-agents", "workflow-automation", "custom-software"],
     cta="Want this for your forwarding team?")

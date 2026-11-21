@@ -20,11 +20,11 @@
     ];
     var EXTRA = {
       'sap-integration': {title:'AI connected to the systems you already run', steps:['Map the data and actions the AI needs in your ERP and CRM','Build secure, approved interfaces with permission checks','Roll out step by step, with testing before go-live'], time:'Scoping in 1–2 weeks', slug:'sap-integration', svc:'Enterprise & SAP integration'},
-      'web-applications': {title:'A custom web app with AI built in', steps:['Shape the workflow with your users in a clickable prototype','Build the app in two-week sprints with a demo each time','Add AI features such as search, summaries and assistants'], time:'MVP in 6–12 weeks', slug:'web-applications', svc:'Custom web applications'}
+      'custom-software': {title:'Custom software with AI built in', steps:['Shape the workflow with your users in a clickable prototype','Build the app in two-week sprints with a demo each time','Add AI features such as search, summaries and assistants'], time:'MVP in 6–12 weeks', slug:'custom-software', svc:'Custom software'}
     };
     var match = function(q){
       if(/(sap|erp|crm|integrat|connect|legacy)/i.test(q)) return EXTRA['sap-integration'];
-      if(/(portal|web ?app|platform|dashboard|tool|saas|website|shop)/i.test(q)) return EXTRA['web-applications'];
+      if(/(portal|web ?app|software|platform|dashboard|tool|saas|website|shop)/i.test(q)) return EXTRA['custom-software'];
       for(var i=0;i<KEYS.length;i++) if(KEYS[i][0].test(q)) return data[KEYS[i][1]];
       return {title:'Let’s scope this together', steps:['Tell us the process and the systems involved','We map where AI saves the most time','You get a short plan with effort and a first prototype'], time:'Reply within one business day', slug:null, svc:'Discovery call'};
     };

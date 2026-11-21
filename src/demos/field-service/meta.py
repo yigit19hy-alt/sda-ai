@@ -11,5 +11,5 @@ USE_CASE = dict(slug="field-service", name="Field service & proof of delivery", 
     how=[("Do the job on the phone", "Start the route, check in at the address, take photos, tick the checklist and capture the customer's signature."),
          ("Let the checks run", "Distance to the address, GPS accuracy, photos, checklist and signature are checked. The proof is Verified only if all four pass, otherwise it goes to the office as Needs review with the reasons."),
          ("Review and send", "Dispatch sees every status change live, approves the proof-of-delivery PDF and sends it to the customer. Managers track first-time-fix rate, time on site and exceptions.")],
-    services=["mobile-apps", "workflow-automation", "web-applications", "data-management"],
+    services=["mobile-apps", "workflow-automation", "custom-software", "data-management"],
     cta="Want this for your field team?")

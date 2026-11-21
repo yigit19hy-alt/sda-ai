@@ -11,5 +11,5 @@ USE_CASE = dict(slug="workflow-management", name="Workflow management", label="O
     how=[("Assign the work", "As team lead, create a task for a team or a person. AI suggests the right team and priority from the description."),
          ("Claim and deliver", "Switch to an employee, claim the team task, attach a document from the library and finish it."),
          ("Approve and track", "The team lead approves or sends it back. The admin sees workload, overdue tasks and the full audit trail.")],
-    services=["workflow-automation", "web-applications", "ai-agents"],
+    services=["workflow-automation", "custom-software", "ai-agents"],
     cta="Want this for your internal workflows?")

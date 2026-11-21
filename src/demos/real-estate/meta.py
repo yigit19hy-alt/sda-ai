@@ -11,5 +11,5 @@ USE_CASE = dict(slug="real-estate", name="Real estate agency", label="Real estat
     how=[("Qualify and match", "An inquiry comes in. AI scores the lead and suggests the best-matching listings, and the agent adds one to the pipeline."),
          ("View and offer", "Schedule a viewing, log the feedback on the phone, create the offer and record the seller's answer."),
          ("Contract and close", "Back office generates the purchase agreement from a template, the owner approves it and it goes out for signature, with a task checklist for the whole team.")],
-    services=["web-applications", "workflow-automation", "ai-agents"],
+    services=["custom-software", "workflow-automation", "ai-agents"],
     cta="Want this for your agency?")

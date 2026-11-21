@@ -30,7 +30,7 @@ dict(slug="ai-agent-cost-uae", date="2026-11-11",
 <tr><td>AI agent or assistant</td><td>AED 13,900</td><td>One agent on chat, WhatsApp or voice, answers from your documents, simple actions in one system</td></tr>
 <tr><td>Workflow automation</td><td>AED 11,900</td><td>One process, for example invoices or approvals, connected to ERP, CRM or email</td></tr>
 <tr><td>AI dashboard or data project</td><td>AED 10,900</td><td>Live KPIs from ERP, Excel and other tools, with AI-written summaries</td></tr>
-<tr><td>Custom web or mobile app</td><td>AED 11,900</td><td>Portal, internal tool or field app built only for your company</td></tr>
+<tr><td>Custom software or mobile app</td><td>AED 11,900</td><td>Portal, internal tool or field app built only for your company</td></tr>
 <tr><td>Large AI platform</td><td>AED 135,000</td><td>Several modules or agents, many integrations, multi-site rollout</td></tr>
 </tbody></table></div>
 <p>You can find the full list, including what each price contains, on our <a href="{r}pricing.html">pricing page</a>.</p>

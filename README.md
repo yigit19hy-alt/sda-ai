@@ -1,6 +1,6 @@
 # SDA AI Services – website
 
-Static website for SDA AI Services: AI agents, workflow automation, custom web and mobile apps, data management and enterprise integration. It includes six interactive demos that run in the browser.
+Static website for SDA AI Services: AI agents, workflow automation, custom software and mobile apps, data management and enterprise integration. It includes six interactive demos that run in the browser.
 
 ## Structure
 

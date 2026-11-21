@@ -11,5 +11,5 @@ USE_CASE = dict(slug="vendor-management", name="Vendor management", label="Procu
     how=[("Compare and award", "As the buyer, compare quotes side by side: exact totals, delivery time, payment terms and a score with visible weights. Award one and a contract draft is filed automatically."),
          ("Approve with a comment", "As the purchasing manager, approve or reject awards and new suppliers with a comment, and see spend by category and supplier."),
          ("Fix supplier problems", "As the quality engineer, run complaints through the 8D steps, rate suppliers and renew expiring certificates such as IATF 16949.")],
-    services=["web-applications", "workflow-automation", "data-management"],
+    services=["custom-software", "workflow-automation", "data-management"],
     cta="Want this for your purchasing team?")

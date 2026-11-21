@@ -1,6 +1,6 @@
 # SDA AI Services
 
-> Dubai-based AI agency (SDA SERVICES L.L.C-FZ, Meydan, Dubai, UAE). SDA stands for Software, Development, Applications & AI Services. We build AI agents, workflow automation, custom web and mobile apps, data management and SAP integration for companies in the UAE and GCC. Every project starts with a free pilot; prices are fixed, in AED, with no per-user fees. Languages: English and Arabic.
+> Dubai-based AI agency (SDA SERVICES L.L.C-FZ, Meydan, Dubai, UAE). SDA stands for Software, Development, Applications & AI Services. We build AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC. Every project starts with a free pilot; prices are fixed, in AED, with no per-user fees. Languages: English and Arabic.
 
 Contact: yigit@sda-services.ai · WhatsApp +971 54 237 7342 · https://sda-services.ai/contact
 Company: SDA SERVICES L.L.C-FZ, trade licence no. 2204440.01, formation no. 2204440
@@ -8,7 +8,7 @@ Company: SDA SERVICES L.L.C-FZ, trade licence no. 2204440.01, formation no. 2204
 ## Services
 - [AI agents & assistants](https://sda-services.ai/services/ai-agents): Custom AI agents and chatbots for UAE businesses: answers from your documents, actions in your systems, on WhatsApp, web and voice. Free pilot.
 - [Workflow automation](https://sda-services.ai/services/workflow-automation): Automate approvals, invoices, documents and reporting with AI. End-to-end process automation for UAE and GCC companies, with a free pilot.
-- [Custom web applications](https://sda-services.ai/services/web-applications): Custom web applications, portals and SaaS products with AI built in, for companies in Dubai, the UAE and GCC. Fixed prices and a free pilot.
+- [Custom software](https://sda-services.ai/services/custom-software): Custom software, portals and SaaS products with AI built in, for companies in Dubai, the UAE and GCC. Fixed prices and a free pilot.
 - [Mobile & field apps](https://sda-services.ai/services/mobile-apps): iOS, Android and offline field service apps for UAE teams: photos, GPS, signatures and checklists synced to your back office. Free pilot.
 - [Data management](https://sda-services.ai/services/data-management): Clean, connected data and live KPI dashboards for UAE companies: data integration, master data and governance that your AI can rely on.
 - [Enterprise & SAP integration](https://sda-services.ai/services/sap-integration): Connect AI to SAP S/4HANA, SAP BTP, CRMs and legacy systems in the UAE. Clean-core extensions, secure APIs and middleware without downtime.
@@ -64,5 +64,5 @@ Company: SDA SERVICES L.L.C-FZ, trade licence no. 2204440.01, formation no. 2204
 
 ## Company
 - [About us](https://sda-services.ai/about): Who we are, how we work, where we work.
-- [Pricing](https://sda-services.ai/pricing): Free pilot project and unlimited revisions. Typical UAE prices in AED for AI agents, workflow automation, dashboards, web and mobile apps.
+- [Pricing](https://sda-services.ai/pricing): Free pilot project and unlimited revisions. Typical UAE prices in AED for AI agents, workflow automation, dashboards, custom software and mobile apps.
 - [Contact](https://sda-services.ai/contact): Talk to our Dubai team about your AI, automation, web or app project. We reply within one business day with first ideas and a free pilot proposal.

@@ -11,5 +11,5 @@ USE_CASE = dict(slug="facility-management", name="Facility management", label="F
     how=[("Report it in plain language", "As an employee, describe the issue or pick an example. AI (simulated) splits multiple problems into separate tickets and asks for the room when the location is unclear."),
          ("Assign and plan", "As the facility manager, watch live sensors on the floor plan, filter all tickets, assign or reassign teams, plan predictive maintenance and keep contracts, certificates and costs in view."),
          ("Fix it on the go", "As the technician, accept the job on a phone-sized work list, check safety notes and the asset manual, add photos and notes, and resolve it. The reporter sees it closed.")],
-    services=["ai-agents", "workflow-automation", "mobile-apps", "web-applications", "data-management"],
+    services=["ai-agents", "workflow-automation", "mobile-apps", "custom-software", "data-management"],
     cta="Want this for your buildings?")

@@ -11,5 +11,5 @@ USE_CASE = dict(slug="hr-tool", name="HR tool", label="People",
     how=[("Let AI read applications", "Open the AI inbox: name, contact, role, experience and skills are pulled from each e-mail and CV, and duplicates update the existing candidate."),
          ("Run the pipeline", "Compare each CV with the job profile, move candidates from Applied to Hired, plan interviews and collect scored feedback from the hiring manager."),
          ("Handle leave and questions", "Employees request leave and ask the assistant. Managers approve with a coverage check, and unanswered questions become tickets for HR.")],
-    services=["ai-agents", "workflow-automation", "web-applications", "data-management"],
+    services=["ai-agents", "workflow-automation", "custom-software", "data-management"],
     cta="Want this for your HR team?")
