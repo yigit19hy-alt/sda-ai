@@ -18,7 +18,7 @@ WHATSAPP_DISPLAY = "+971 54 237 7342" # how the number is shown on the pages
 WHATSAPP_TEXT = "Hello SDA AI Services, I would like to talk about a project."  # pre-filled first message
 # Google Calendar booking page (yigit@sda-services.ai, "Free 30-minute discovery call", Mon–Fri 9–17 Dubai time)
 BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0NwR_cV6fana6F9QDSuWfoKAGoRw3_kfl0jSYuho7E-LeVSI1pGvLhfV6qC5lEAHz7iyCo_OBK"
-SOCIAL = []       # profile URLs, e.g. ["https://www.linkedin.com/company/sda-ai-services"] (schema sameAs + footer)
+SOCIAL = ["https://x.com/sdaservices", "https://www.instagram.com/sdaservices/", "https://www.tiktok.com/@sdaservices"]  # profile URLs, e.g. ["https://www.linkedin.com/company/sda-ai-services"] (schema sameAs + footer)
 LICENSE_NO = "2204440.01"  # trade licence number (legal notice, footer, structured data)
 FORMATION_NO = "2204440"   # company formation number (legal notice, structured data)
 ADS_PRIVACY = False  # set True when Google Ads tracking is switched on in src/assets/consent.js (adds the privacy section and cookie note)
