@@ -18,7 +18,7 @@ WHATSAPP_DISPLAY = "+971 54 237 7342" # how the number is shown on the pages
 WHATSAPP_TEXT = "Hello SDA AI Services, I would like to talk about a project."  # pre-filled first message
 # Google Calendar booking page (yigit@sda-services.ai, "Free 30-minute discovery call", Mon–Fri 9–17 Dubai time)
 BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0NwR_cV6fana6F9QDSuWfoKAGoRw3_kfl0jSYuho7E-LeVSI1pGvLhfV6qC5lEAHz7iyCo_OBK"
-SOCIAL = []       # profile URLs, e.g. ["https://www.linkedin.com/company/sda-ai-services"] (schema sameAs + footer)
+SOCIAL = ["https://x.com/sdaservices", "https://www.instagram.com/sdaservices/", "https://www.tiktok.com/@sdaservices"]  # profile URLs, e.g. ["https://www.linkedin.com/company/sda-ai-services"] (schema sameAs + footer)
 LICENSE_NO = "2204440.01"  # trade licence number (legal notice, footer, structured data)
 FORMATION_NO = "2204440"   # company formation number (legal notice, structured data)
 ADS_PRIVACY = False  # set True when Google Ads tracking is switched on in src/assets/consent.js (adds the privacy section and cookie note)
@@ -122,13 +122,14 @@ SERVICES = [
   dict(slug="custom-software", icon="web", name="Custom software",
     title="Custom Software Development with AI",
     meta="Custom software, portals and SaaS products with AI built in. React, Next.js and Python, delivered fast, accessible and maintainable.",
-    h1="Custom software with AI built in.",
-    lede="Portals, internal tools and SaaS products, designed around your users and delivered as fast, accessible software your team can maintain.",
+    h1="Custom software development in Dubai, with AI built in.",
+    lede="Portals, internal tools and SaaS products for companies in Dubai, the UAE and GCC, designed around your users and delivered as fast, accessible software your team can maintain.",
     short="Portals, internal tools and SaaS products with AI built in, delivered as fast, maintainable software.",
     chips=["React / Next.js", "APIs", "Cloud native"],
     facts=[("Typical MVP", "6–12 weeks"), ("Frontend", "React, Next.js, TypeScript"), ("Backend", "Node.js, Python, PostgreSQL"), ("Hosting", "AWS, Azure, GCP")],
     intro=["Off-the-shelf software rarely fits how your business actually works. Custom software can match your process exactly, connect to your existing systems and include AI features where they add real value.",
-           "We take a product from first concept through design, development and launch, with automated tests, CI/CD and documentation so your team or ours can keep improving it."],
+           "We take a product from first concept through design, development and launch, with automated tests, CI/CD and documentation so your team or ours can keep improving it.",
+           "From our office in Dubai we build for the way companies in the UAE work: English and Arabic side by side, prices and invoices in AED with VAT, hosting in UAE cloud regions when your data has to stay in the country, and a fixed price after a free pilot."],
     deliver=[("Product discovery", "User interviews, scope and a clickable prototype before development starts."),
              ("UX/UI design", "Clean, accessible interfaces that follow WCAG and your brand."),
              ("Full-stack development", "TypeScript frontends, robust APIs and well-modelled databases."),
@@ -139,10 +140,12 @@ SERVICES = [
               ("Internal tools", "Replace spreadsheets with a proper app for planning or approvals."),
               ("SaaS MVP", "Launch a new AI product to your first customers."),
               ("Customer portal", "Let customers track orders, tickets and invoices online.")],
-    faq=[("How long does it take to build custom software?", "A focused MVP usually takes 6 to 12 weeks. We deliver in two-week sprints so you see working software early and can adjust priorities."),
+    faq=[("What does custom software development cost in Dubai?", "Custom software projects start from AED 11,900, excluding 5 % VAT. The pilot is free, and you get a binding fixed price once the scope is clear, with no per-user fees."),
+         ("How long does it take to build custom software?", "A focused MVP usually takes 6 to 12 weeks. We deliver in two-week sprints so you see working software early and can adjust priorities."),
          ("Who owns the code?", "You do. All source code, designs and documentation are transferred to you."),
          ("Can you take over an existing application?", "Yes. We start with a code and architecture review, then stabilise and extend the application."),
-         ("Do you provide support after launch?", "Yes. We offer maintenance and further development packages with agreed response times.")],
+         ("Do you provide support after launch?", "Yes. We offer maintenance and further development packages with agreed response times."),
+         ("Do you build software in Arabic and host it in the UAE?", "Yes. We deliver interfaces in English and Arabic, including right-to-left layouts, and host in UAE cloud regions or in your own environment.")],
     usecase="vendor-management"),
   dict(slug="mobile-apps", icon="mobile", name="Mobile & field apps",
     title="Mobile App & Field Service App Development",
@@ -241,6 +244,7 @@ _in_spec = _ilu.spec_from_file_location("insights", ROOT / "src" / "insights.py"
 _IN = _ilu.module_from_spec(_in_spec); _in_spec.loader.exec_module(_IN)
 POSTS = sorted(_IN.POSTS, key=lambda x: x["date"], reverse=True)
 LP_BY_KIND = {k: [x for x in LANDING if x["kind"] == k] for k in HUBS}
+DEV_PAGES = ("software-development-dubai", "software-development-uae", "ai-development")  # main search pages for software and AI development
 IND_ICON = lambda d: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{d}</svg>'
 INDUSTRIES = [
   dict(slug="manufacturing", name="Manufacturing",
@@ -281,10 +285,10 @@ UC = {u["slug"]: u for u in USE_CASES}
 # --------------------------------------------------------------------------
 GCC = ["United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Bahrain", "Oman"]
 SEO = {
-  "home": ("SDA AI Services | AI Automation & Software in Dubai, UAE",
-           "Dubai-based AI agency building AI agents, workflow automation and custom software and mobile apps for companies in the UAE and GCC. Free pilot project."),
-  "services": ("AI Development Services in Dubai, UAE | SDA AI Services",
-               "AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for UAE and GCC companies. From prototype to production."),
+  "home": ("AI & Software Development Company in Dubai | SDA AI Services",
+           "Software and AI development company in Dubai: AI agents, workflow automation, custom software and mobile apps for companies in the UAE and GCC. Free pilot."),
+  "services": ("AI & Software Development Services, Dubai | SDA AI Services",
+               "AI and software development services in Dubai: AI agents, workflow automation, custom software, mobile apps, data management and SAP integration for the UAE."),
   "use-cases": ("AI Software Demos: Try {n} Live Use Cases | SDA AI Services",
                 "Try {n} interactive demos of AI business software: workflows, field service, HR, real estate, freight forwarding, construction, dashboards and more."),
   "pricing": ("AI Development Pricing in the UAE (AED) | SDA AI Services",
@@ -295,8 +299,8 @@ SEO = {
                 "Custom AI agents and chatbots for UAE businesses: answers from your documents, actions in your systems, on WhatsApp, web and voice. Free pilot."),
   "workflow-automation": ("AI Workflow Automation in Dubai, UAE | SDA AI Services",
                           "Automate approvals, invoices, documents and reporting with AI. End-to-end process automation for UAE and GCC companies, with a free pilot."),
-  "custom-software": ("Custom Software Development Dubai | SDA AI Services",
-                       "Custom software, portals and SaaS products with AI built in, for companies in Dubai, the UAE and GCC. Fixed prices and a free pilot."),
+  "custom-software": ("Custom Software Development in Dubai, UAE | SDA AI Services",
+                       "Custom software development in Dubai: portals, internal tools and SaaS products with AI built in, for companies in the UAE and GCC. Fixed prices, free pilot."),
   "mobile-apps": ("Mobile App Development in Dubai | SDA AI Services",
                   "iOS, Android and offline field service apps for UAE teams: photos, GPS, signatures and checklists synced to your back office. Free pilot."),
   "data-management": ("Data Management & AI Dashboards Dubai | SDA AI Services",
@@ -496,14 +500,14 @@ ORG_LD = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id
           "legalName": "SDA SERVICES L.L.C-FZ",
           "url": SITE_URL + "/", "email": EMAIL,
           "logo": {"@type": "ImageObject", "url": SITE_URL + "/assets/brand/logo.png"}, "image": OG_IMAGE,
-          "description": "Dubai-based AI agency: AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC.",
+          "description": "Software and AI development company in Dubai: AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC.",
           "address": {"@type": "PostalAddress", "streetAddress": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba",
                       "addressLocality": "Dubai", "addressRegion": "Dubai", "addressCountry": "AE"},
           "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}],
           "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "areaServed": ["AE", "SA", "QA", "KW", "BH", "OM"], "availableLanguage": ["English", "Arabic"]}],
           "areaServed": [{"@type": "Country", "name": c} for c in GCC],
           "knowsLanguage": ["en", "ar"], "priceRange": "AED 10,900+",
-          "knowsAbout": ["AI agents", "Workflow automation", "Custom software", "Mobile apps", "Data management", "SAP integration"]}
+          "knowsAbout": ["Software development", "AI development", "Custom software development", "Web application development", "Mobile app development", "AI agents", "Workflow automation", "Data management", "SAP integration"]}
 if PHONE or WHATSAPP:
     # no landline yet: the WhatsApp business number doubles as the phone number in the structured data (same number as in directory listings)
     _tel = PHONE.replace(" ", "") if PHONE else "+" + WHATSAPP
@@ -663,9 +667,9 @@ def home():
     chips = "".join(f'<button type="button" data-i="{i}">{e(p["q"])}</button>' for i, p in enumerate(PROMPTS))
     pdata = json.dumps([dict(q=p["q"], title=p["title"], steps=p["steps"], time=p["time"], slug=p["slug"], svc=SVC[p["slug"]]["name"]) for p in PROMPTS])
     body = f"""<header class="hero"><div class="wrap">
-  <p class="kicker rise">{SP}AI agency in Dubai for the UAE &amp; GCC</p>
+  <p class="kicker rise">{SP}Software &amp; AI development company in Dubai</p>
   <h1 class="rise">AI that takes <span class="soft">manual work</span> off your team{SPG()}</h1>
-  <p class="lede rise d1">From Dubai, SDA AI Services designs, builds and runs <b>AI agents, automation and custom software</b> for companies across the UAE and GCC that want working systems in production, not slide decks.</p>
+  <p class="lede rise d1">SDA AI Services is a software and AI development company in Dubai. We design, build and run <b>AI agents, automation and custom software</b> for companies across the UAE and GCC that want working systems in production, not slide decks.</p>
   <div class="cta-row rise d2">{pilot_btn(r)}{book_btn(r, "btn btn-glass")}</div>
   <ul class="hero-trust rise d2" aria-label="Why it is low risk"><li>{CHECK_ICON}<span><b>Free pilot</b>, no obligation</span></li><li>{CHECK_ICON}<span>Fixed prices</span></li><li>{CHECK_ICON}<span>Reply within one business day</span></li></ul>
   <div class="ask rise d3" id="prompt">
@@ -685,6 +689,12 @@ def home():
 <section class="block" id="services"><div class="wrap">
   <div class="sec-head"><h2>Six ways we put AI to work</h2><p>Each engagement goes from first prototype to production code, with the integrations, security and monitoring an operations team needs.</p></div>
   {bento(r)}
+</div></section>
+
+<section class="block" id="development" style="padding-top:20px"><div class="wrap">
+  <div class="sec-head left" style="margin-bottom:28px"><h2>Software and AI development in Dubai, for the UAE and GCC</h2><p>One team for the whole build: custom software, web applications, mobile apps and the AI inside them. Built in Dubai, in English and Arabic, with a free pilot and a fixed price in AED.</p></div>
+  <div class="related">{"".join(f'<a class="glass" href="solutions/{x["slug"]}.html"><b>{e(x["h1"])}</b><span>{e(x["meta"])}</span></a>' for x in LP_BY_KIND["solutions"] if x["slug"] in DEV_PAGES)}</div>
+  <p class="note" style="margin-top:22px">Want numbers first? Read <a class="link" href="insights/software-development-cost-uae.html">what software development costs in Dubai and the UAE</a> or see our <a class="link" href="pricing.html">prices in AED</a>.</p>
 </div></section>
 
 <section class="block" id="use-cases" style="padding-top:20px"><div class="wrap">
@@ -728,8 +738,8 @@ def home():
 
 def services_hub():
     r = "../"
-    body = page_hero(r, [("Home", "index.html"), ("Services", None)], "AI software and app development services",
-                     "From AI agents to enterprise integration, we cover the full path from idea to production software. Pick a service to see what we deliver, typical projects and answers to common questions.") + f"""
+    body = page_hero(r, [("Home", "index.html"), ("Services", None)], "AI and software development services in Dubai, UAE",
+                     "From AI agents to custom software and enterprise integration, we cover the full path from idea to production software for companies in the UAE and GCC. Pick a service to see what we deliver, typical projects and answers to common questions.") + f"""
 <section class="block" style="padding-top:20px"><div class="wrap">{bento(r)}</div></section>
 <section class="block" style="padding-top:0"><div class="wrap">
   <div class="sec-head left" style="margin-bottom:28px"><h2>Focused solutions</h2><p>Proven setups for the requests we hear most often in the UAE and GCC.</p></div>
@@ -1022,7 +1032,7 @@ def lp_page(p):
   <p class="note lp-more"><b>More {e(hub['name'].lower())}:</b> {others}</p>
 </div></section>
 {cta_band(r, e(p['cta']), "Tell us about your process. We reply within one business day and propose a free pilot you can test with your own examples.")}"""
-    area = [{"@type": "Country", "name": p["country"]}] if kind == "locations" else [{"@type": "Country", "name": c} for c in GCC]
+    area = [{"@type": "Country", "name": p["country"]}] if p.get("country") else [{"@type": "Country", "name": c} for c in GCC]
     svc_ld = {"@context": "https://schema.org", "@type": "Service", "name": p["h1"], "description": p["meta"], "url": abs_url(path),
               "provider": {"@id": ORG_ID}, "areaServed": area,
               "serviceType": {"locations": "AI development and automation", "industries": f"AI solutions for {p['name'].lower()}", "solutions": p["name"]}[kind]}
@@ -1334,7 +1344,7 @@ def main():
             lm[pth] = {"hash": h, "date": today}
     lm = {k: v for k, v in lm.items() if k in pages}
     lm_file.write_text(json.dumps(lm, indent=1, sort_keys=True) + "\n")
-    prio = lambda p: "1.0" if p == "index.html" else "0.9" if p in ("services/index.html", "pricing.html", "contact.html", "locations/dubai.html") or p.startswith("services/") else "0.3" if p in ("privacy.html", "legal-notice.html") else "0.8" if p.split("/")[0] in HUBS or p.startswith("insights/") or p == "about.html" else "0.7"
+    prio = lambda p: "1.0" if p == "index.html" else "0.9" if p in ("services/index.html", "pricing.html", "contact.html", "locations/dubai.html") or p.startswith("services/") or p in tuple(f"solutions/{s}.html" for s in DEV_PAGES) else "0.3" if p in ("privacy.html", "legal-notice.html") else "0.8" if p.split("/")[0] in HUBS or p.startswith("insights/") or p == "about.html" else "0.7"
     urls = "".join(f"  <url><loc>{abs_url(p)}</loc><lastmod>{lm[p]['date']}</lastmod><priority>{prio(p)}</priority></url>\n" for p in pages if p not in ("404.html", "thanks.html", "meet.html"))
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     shutil.copy(ROOT / "src" / "_headers", OUT / "_headers")
@@ -1347,7 +1357,7 @@ def main():
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     # llms.txt: plain-language map of the site for AI search engines (ChatGPT, Perplexity, Gemini, Claude)
     sec = lambda items: "".join(f"- [{n}]({u}): {d}\n" for n, u, d in items)
-    llms = (f"# {BRAND}\n\n> Dubai-based AI agency (SDA SERVICES L.L.C-FZ, Meydan, Dubai, UAE). SDA stands for Software, Development, Applications & AI Services. "
+    llms = (f"# {BRAND}\n\n> Software and AI development company in Dubai (SDA SERVICES L.L.C-FZ, Meydan, Dubai, UAE). SDA stands for Software, Development, Applications & AI Services. "
             "We build AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC. "
             "Every project starts with a free pilot; prices are fixed, in AED, with no per-user fees. Languages: English and Arabic.\n\n"
             f"Contact: {EMAIL}{(' · WhatsApp ' + WHATSAPP_DISPLAY) if WHATSAPP else ''} · {abs_url('contact.html')}\n"

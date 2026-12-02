@@ -7,6 +7,120 @@ Body HTML may use {r} for the relative root (e.g. href="{r}pricing.html").
 """
 
 POSTS = [
+dict(slug="software-development-cost-uae", date="2026-12-02",
+  title="Software Development Cost in Dubai & UAE",
+  meta="What custom software costs in Dubai and the UAE in 2026: starting prices in AED, what drives the budget, running costs after launch and how to avoid surprises.",
+  h1="How much does software development cost in Dubai and the UAE?",
+  lede="A plain price guide in AED for 2026: what custom software, web applications and mobile apps cost to build, what they cost to run and which decisions move the budget.",
+  takeaways=["Focused custom software and mobile app projects start from about AED 11,900 (excl. VAT); larger platforms reach six figures.",
+             "Integrations, user roles, languages and the number of screens drive the price far more than the technology.",
+             "Budget for running costs from about AED 1,100 per month for hosting, monitoring and updates.",
+             "A fixed price after a pilot protects your budget better than an open hourly contract."],
+  topics=["custom-software", "mobile-apps", "software-development-dubai", "software-development-uae", "dubai", "data-management"],
+  body="""
+<h2>The short answer</h2>
+<p>A focused piece of custom software, such as an internal tool that replaces a spreadsheet process or a simple customer portal, starts at around AED 11,900 for the build. A product with several user roles, integrations to your ERP and a mobile app costs a multiple of that. Large platforms with many integrations, several languages and high security requirements reach six figures in AED.</p>
+<p>The range is wide because "software" covers very different things. The useful question is not what software costs in general, but what the first version that solves your problem costs. That number is usually much smaller than the budget for the full vision.</p>
+
+<h2>Typical starting prices in AED</h2>
+<p>These are the starting prices we use for fixed-price projects after a free pilot. All prices exclude 5 % UAE VAT.</p>
+<div class="tbl"><table>
+<thead><tr><th>Project type</th><th>Starting price</th><th>Typical scope</th></tr></thead>
+<tbody>
+<tr><td>Custom software or portal</td><td>AED 11,900</td><td>One core process, roles and permissions, built only for your company</td></tr>
+<tr><td>Mobile app</td><td>AED 11,900</td><td>iOS and Android, photos, GPS and signatures, synced to your back office</td></tr>
+<tr><td>Dashboard or data project</td><td>AED 10,900</td><td>Live KPIs from your ERP, Excel files and other tools</td></tr>
+<tr><td>Workflow automation</td><td>AED 11,900</td><td>One process, such as approvals or invoice handling, connected to your systems</td></tr>
+<tr><td>AI agent or assistant</td><td>AED 13,900</td><td>One agent on chat, WhatsApp or voice that answers from your documents</td></tr>
+</tbody></table></div>
+<p>The full list is on our <a href="{r}pricing.html">pricing page</a>.</p>
+
+<h2>What drives the price</h2>
+<ul>
+<li><b>Integrations:</b> every system the software must talk to, such as SAP, a CRM, a payment provider or a government service, adds design, testing and security work.</li>
+<li><b>User roles and permissions:</b> software for one team is simple. Software for customers, suppliers, managers and auditors, each with different rights, is not.</li>
+<li><b>Number of screens and workflows:</b> the more steps and special cases you automate, the more there is to build and test.</li>
+<li><b>Languages:</b> Arabic and English side by side mean two sets of texts and right-to-left layouts that have to be tested properly.</li>
+<li><b>Mobile and offline:</b> an app that works without a signal on a site or in a warehouse needs careful data synchronisation.</li>
+<li><b>Security and compliance:</b> single sign-on, audit trails, hosting inside the UAE and data protection reviews add effort, and they are worth it.</li>
+</ul>
+
+<h2>Fixed price, hourly rate or dedicated team?</h2>
+<p>Software companies in Dubai and the UAE mostly sell in one of three ways.</p>
+<ul>
+<li><b>Fixed price:</b> you agree on scope and price before the build. This protects your budget, as long as the scope is clear. It works best after a pilot or prototype has shown what you really need.</li>
+<li><b>Time and materials:</b> you pay per hour or day. This is flexible, but the risk of delay sits with you. Rates that Dubai agencies publish on directories such as Clutch range from under USD 25 to more than USD 100 per hour, so compare what an hour actually delivers, not just the rate.</li>
+<li><b>Dedicated team:</b> you rent developers by the month. This suits companies with their own product managers and a long roadmap, less so a first project.</li>
+</ul>
+
+<h2>Running costs after launch</h2>
+<p>Software is not finished on launch day. Plan for hosting, monitoring, security updates and small changes. Our operations plans start at AED 1,100 per month, AED 2,200 with monthly change hours included and AED 4,400 for business-critical systems. If the software uses AI models, their usage is billed by volume on top.</p>
+<p>Also ask about licence fees. Software built for your company should not carry per-user fees, which is one of the main cost advantages over subscription products once your team grows.</p>
+
+<h2>Custom software or off-the-shelf?</h2>
+<p>If a standard product covers your process well, buy it. Custom software pays off when the process is specific to your company, when you would otherwise bend your work around a tool, when per-user subscription fees add up, or when the software itself is part of what you sell. Many companies combine both: a standard ERP in the middle and custom portals, apps and automation around it.</p>
+
+<h2>How to keep the budget under control</h2>
+<ul>
+<li>Start with one process and one group of users, and extend from there.</li>
+<li>Ask for a clickable prototype or pilot before you sign a large contract.</li>
+<li>Get a fixed price with a written list of what is included, including revisions.</li>
+<li>Make sure you own the source code, so you are never locked in.</li>
+<li>Agree on the monthly running costs before the build starts.</li>
+</ul>
+<p>If you want a number for your own project, <a href="{r}contact.html">tell us about it</a>. We build a free pilot for one use case and then give you a binding fixed price. You can also read more about our <a href="{r}services/custom-software.html">custom software development</a> and <a href="{r}solutions/software-development-dubai.html">software development in Dubai</a>.</p>
+""",
+  faq=[("How much does it cost to build custom software in Dubai?", "Focused projects start from about AED 11,900 excluding VAT. Products with several user roles, integrations and a mobile app cost a multiple of that, and large platforms reach six figures in AED."),
+       ("How much does a mobile app cost in the UAE?", "Our mobile app projects for iOS and Android start from AED 11,900 excluding VAT. Offline mode, integrations and the number of screens drive the final price."),
+       ("How long does software development take?", "A pilot takes about one week. A focused first version usually takes 6 to 12 weeks. Larger platforms are delivered in stages over several months."),
+       ("Is VAT included in software development prices?", "Prices in the UAE are normally quoted excluding 5 % VAT. Ours are in AED and exclude VAT.")]),
+
+dict(slug="choose-software-development-company-dubai", date="2026-12-02",
+  title="How to Choose a Software Company in Dubai",
+  meta="Eight checks before you hire a software development company in Dubai: working software, the team behind it, fixed prices, code ownership, hosting and support.",
+  h1="How to choose a software development company in Dubai",
+  lede="Hundreds of companies in Dubai offer software development. These eight checks show you within a week or two which of them will deliver software your team actually uses.",
+  takeaways=["Judge working software, not presentations: ask for a demo you can click through or a pilot.",
+             "Find out who will really build your software, and talk to those people before you sign.",
+             "Insist on a fixed price with a clear scope, and on owning the source code.",
+             "Clarify hosting, data protection and support costs before the project starts."],
+  topics=["custom-software", "software-development-dubai", "software-development-uae", "mobile-apps", "dubai", "ai-development"],
+  body="""
+<h2>Why the choice is hard</h2>
+<p>Software companies in Dubai range from one-person studios to offices of global outsourcing firms, and their websites promise much the same. The differences show only when you look at how they work. The checks below take little time and filter out most poor fits.</p>
+
+<h2>1. Can you try something they built?</h2>
+<p>Screenshots prove little. Ask for a live demo you can click through yourself, with different user roles. Better still, ask for a small pilot on your own process. A company that builds well can show working software within days.</p>
+
+<h2>2. Who will actually build it?</h2>
+<p>Ask who writes the code and where they are. Many firms sell in Dubai and build elsewhere, which can work well, but you should know it and meet the people. Short lines between you and the developers prevent most misunderstandings.</p>
+
+<h2>3. Do they understand your process?</h2>
+<p>A good partner asks how the work is done today, who does it and where it goes wrong, before talking about technology. If the first meeting is only about frameworks and features, expect software that matches the specification and misses the point.</p>
+
+<h2>4. How is the price set?</h2>
+<p>Ask for a fixed price once the scope is clear, and for a written list of what it includes: design, integrations, languages, testing, training and revisions. With hourly contracts, ask for an estimate and how overruns are handled. Check for per-user fees that grow with your team.</p>
+
+<h2>5. Who owns the code?</h2>
+<p>You should own the source code, the designs and the documentation of software built for you, and get access to the repository. Without that you depend on one supplier for every future change.</p>
+
+<h2>6. Where does it run, and is your data protected?</h2>
+<p>Ask where the software is hosted, whether hosting inside the UAE is possible, who can access your data and how backups work. If you are licensed in DIFC or ADGM, ask how their data protection rules are covered. If the software issues invoices, ask about the UAE e-invoicing rules that start in 2027.</p>
+
+<h2>7. Does it work in Arabic?</h2>
+<p>If customers or staff use Arabic, see a real right-to-left screen from a past project. Arabic added at the end of a project usually looks like it.</p>
+
+<h2>8. What happens after launch?</h2>
+<p>Software needs hosting, monitoring, security updates and small improvements. Ask for the monthly cost, the response times and what happens if you want to move to another supplier later.</p>
+
+<h2>A quick way to compare</h2>
+<p>Give two or three companies the same small task from your daily work and a week to show a result. You will learn more from what they deliver, and from the questions they ask, than from any proposal. Also ask for the trade licence and the legal entity that will sign your contract.</p>
+<p>You can run this test with us: <a href="{r}contact.html">request a free pilot</a>, <a href="{r}use-cases/index.html">try our live demos</a> or read what <a href="{r}insights/software-development-cost-uae.html">software development costs in Dubai and the UAE</a>.</p>
+""",
+  faq=[("How many software companies are there in Dubai?", "Public directories list several hundred software development companies serving Dubai, from small studios to large outsourcing firms. That is why a practical test, such as a pilot, is the fastest way to compare them."),
+       ("Should we choose a local or an offshore software company?", "Both can work. A company based in the UAE is easier to meet, contracts under local law and knows local requirements such as Arabic, VAT and data protection rules. What matters most is that you can talk directly to the people who build your software."),
+       ("What should a software development contract include?", "Scope, fixed price or rates, timeline, what counts as accepted, ownership of code and data, confidentiality, hosting and support terms, and what happens if either side ends the project.")]),
+
 dict(slug="ai-agent-cost-uae", date="2026-11-11",
   title="AI Agent Cost in the UAE: 2026 Prices in AED",
   meta="What AI agents, chatbots and automations cost in the UAE in 2026: typical prices in AED, what drives the price, running costs and how to start with a free pilot.",
