@@ -319,6 +319,8 @@ SEO = {
                          "Freight forwarding and customs clearance software demo for UAE forwarders: shipments, documents, customs status and customer updates."),
   "hr-tool": ("AI HR Software Demo: Recruiting & Leave | SDA AI Services",
               "Try an AI HR tool: emails become candidates, CVs are matched to jobs, leave is approved with a coverage check and HR questions get answered."),
+  "project-billing": ("Contractor Billing Portal Demo | SDA AI Services",
+                      "Interactive contractor billing demo: monthly statements with hours, travel expenses and PDF timesheets, payment terms and approval by the billing team."),
   "real-estate": ("Real Estate CRM Demo: Leads & Viewings | SDA AI Services",
                   "Interactive real estate CRM demo: listings, leads, viewings, sales pipeline and contracts in one system for brokers and developers."),
   "vendor-management": ("AI Vendor Management Software Demo | SDA AI Services",
