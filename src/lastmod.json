@@ -37,15 +37,15 @@
  },
  "industries/professional-services.html": {
   "date": "2026-12-17",
-  "hash": "4d062b2aad0b"
+  "hash": "39d9644b0591"
  },
  "industries/real-estate.html": {
   "date": "2026-12-17",
   "hash": "1b71fe816126"
  },
  "insights/ai-agent-cost-uae.html": {
-  "date": "2026-12-02",
-  "hash": "01a41900c44f"
+  "date": "2026-12-17",
+  "hash": "51a21a73f7e1"
  },
  "insights/ai-agent-vs-chatbot.html": {
   "date": "2026-12-02",
@@ -76,8 +76,8 @@
   "hash": "9675fe4bdfeb"
  },
  "insights/index.html": {
-  "date": "2026-12-02",
-  "hash": "ae87740f115f"
+  "date": "2026-12-17",
+  "hash": "be01408fed76"
  },
  "insights/software-development-cost-uae.html": {
   "date": "2026-12-02",
@@ -156,8 +156,8 @@
   "hash": "2d87945c3aa2"
  },
  "services/index.html": {
-  "date": "2026-12-02",
-  "hash": "f90c2610e169"
+  "date": "2026-12-17",
+  "hash": "1057f7685a3c"
  },
  "services/mobile-apps.html": {
   "date": "2026-12-02",
@@ -177,7 +177,7 @@
  },
  "solutions/ai-consulting.html": {
   "date": "2026-12-17",
-  "hash": "5dd9e5150097"
+  "hash": "c2d3f3edc0cb"
  },
  "solutions/ai-development.html": {
   "date": "2026-12-17",
@@ -201,7 +201,7 @@
  },
  "solutions/index.html": {
   "date": "2026-12-17",
-  "hash": "e06cee309811"
+  "hash": "e8566532bfa4"
  },
  "solutions/software-development-dubai.html": {
   "date": "2026-12-17",
@@ -249,7 +249,7 @@
  },
  "use-cases/project-billing.html": {
   "date": "2026-12-17",
-  "hash": "3d75825e4172"
+  "hash": "b144fa874cad"
  },
  "use-cases/real-estate.html": {
   "date": "2026-12-17",
