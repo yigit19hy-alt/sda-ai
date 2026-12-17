@@ -15,8 +15,6 @@
     var m2 = function (n) { return money(n, Math.round(n * 100) % 100 !== 0); };
     var dLong = function (off) { return SDA.fmtDate(SDA.today(off)); };
     var dShort = function (off) { return SDA.today(off).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
-    var iso = function (t) { return '\u2066' + String(t).replace(/-/g, '-\u2060') + '\u2069'; };
-    var dAr = function (off) { var d = SDA.today(off); return pad(d.getDate()) + '/' + pad(d.getMonth() + 1) + '/' + d.getFullYear(); };
     var rel = function (off) { return off === 0 ? 'Today' : off === 1 ? 'Tomorrow' : off === -1 ? 'Yesterday' : dShort(off); };
     var nowT = function () { return new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); };
     var relL = function (off) { var r = rel(off); return /^(Today|Tomorrow|Yesterday)$/.test(r) ? r.toLowerCase() : r; };
@@ -64,18 +62,18 @@
     var MYC = 'dp';
     var HOME = { coord: 'home', broker: 'queue', customer: 'portal' };
     var CUST = {
-      dp: { id: 'dp', name: 'Desert Palm Furnishings LLC', short: 'Desert Palm', contact: 'Fatima Al Mansoori', first: 'Fatima', firstAr: 'فاطمة', zone: 'Dubai mainland', wh: 'Al Quoz Industrial Area 3, Dubai', whS: 'Al Quoz', whAr: 'منطقة القوز الصناعية 3، دبي', code: 'AE-IMP-104822', phone: '+971 50 *** 4417', mail: 'fatima@desertpalm.example' },
-      ge: { id: 'ge', name: 'Gulfline Electronics FZE', short: 'Gulfline', contact: 'Khalid Al Suwaidi', first: 'Khalid', firstAr: 'خالد', zone: 'Jebel Ali Free Zone', fz: true, wh: 'JAFZA South, Jebel Ali Free Zone', whS: 'JAFZA South', whAr: 'جافزا الجنوبية، المنطقة الحرة لجبل علي', code: 'AE-FZ-208311', phone: '+971 55 *** 0932', mail: 'khalid@gulfline.example' },
-      of: { id: 'of', name: 'Oasis Fresh Foods LLC', short: 'Oasis Fresh', contact: 'Sarah Johnson', first: 'Sarah', firstAr: 'سارة', zone: 'Sharjah mainland', wh: 'Industrial Area 6, Sharjah', whS: 'Sharjah', whAr: 'المنطقة الصناعية 6، الشارقة', code: 'AE-IMP-117405', phone: '+971 52 *** 7781', mail: 'sarah@oasisfresh.example' },
-      mm: { id: 'mm', name: 'Marina Medical Supplies LLC', short: 'Marina Medical', contact: 'Michael Brown', first: 'Michael', firstAr: 'مايكل', zone: 'Abu Dhabi mainland', wh: 'Mussafah M-14, Abu Dhabi', whS: 'Mussafah', whAr: 'مصفح \u2066M-\u206014\u2069، أبوظبي', code: 'AE-IMP-122960', phone: '+971 50 *** 2208', mail: 'michael@marinamedical.example' },
-      fa: { id: 'fa', name: 'Falcon Auto Parts FZCO', short: 'Falcon Auto', contact: 'Aisha Rahman', first: 'Aisha', firstAr: 'عائشة', zone: 'Dubai South free zone', fz: true, wh: 'Logistics District, Dubai South', whS: 'Dubai South', whAr: 'المنطقة اللوجستية، دبي الجنوب', code: 'AE-FZ-231078', phone: '+971 56 *** 6150', mail: 'aisha@falconauto.example' }
+      dp: { id: 'dp', name: 'Desert Palm Furnishings LLC', short: 'Desert Palm', contact: 'Fatima Al Mansoori', first: 'Fatima', zone: 'Dubai mainland', wh: 'Al Quoz Industrial Area 3, Dubai', whS: 'Al Quoz', code: 'AE-IMP-104822', phone: '+971 50 *** 4417', mail: 'fatima@desertpalm.example' },
+      ge: { id: 'ge', name: 'Gulfline Electronics FZE', short: 'Gulfline', contact: 'Khalid Al Suwaidi', first: 'Khalid', zone: 'Jebel Ali Free Zone', fz: true, wh: 'JAFZA South, Jebel Ali Free Zone', whS: 'JAFZA South', code: 'AE-FZ-208311', phone: '+971 55 *** 0932', mail: 'khalid@gulfline.example' },
+      of: { id: 'of', name: 'Oasis Fresh Foods LLC', short: 'Oasis Fresh', contact: 'Sarah Johnson', first: 'Sarah', zone: 'Sharjah mainland', wh: 'Industrial Area 6, Sharjah', whS: 'Sharjah', code: 'AE-IMP-117405', phone: '+971 52 *** 7781', mail: 'sarah@oasisfresh.example' },
+      mm: { id: 'mm', name: 'Marina Medical Supplies LLC', short: 'Marina Medical', contact: 'Michael Brown', first: 'Michael', zone: 'Abu Dhabi mainland', wh: 'Mussafah M-14, Abu Dhabi', whS: 'Mussafah', code: 'AE-IMP-122960', phone: '+971 50 *** 2208', mail: 'michael@marinamedical.example' },
+      fa: { id: 'fa', name: 'Falcon Auto Parts FZCO', short: 'Falcon Auto', contact: 'Aisha Rahman', first: 'Aisha', zone: 'Dubai South free zone', fz: true, wh: 'Logistics District, Dubai South', whS: 'Dubai South', code: 'AE-FZ-231078', phone: '+971 56 *** 6150', mail: 'aisha@falconauto.example' }
     };
     var CIDS = ['dp', 'ge', 'of', 'mm', 'fa'];
     var PORT = {
-      jea: { n: 'Jebel Ali Port', s: 'Jebel Ali', ar: 'ميناء جبل علي', base: 'Jebel Ali' },
-      khp: { n: 'Khalifa Port, Abu Dhabi', s: 'Khalifa Port', ar: 'ميناء خليفة', base: 'Khalifa Port' },
-      dwc: { n: 'Dubai South air cargo (DWC)', s: 'Dubai South', ar: 'مطار آل مكتوم الدولي في دبي الجنوب', base: 'Dubai South' },
-      ghw: { n: 'Al Ghuwaifat border crossing', s: 'Al Ghuwaifat', ar: 'منفذ الغويفات الحدودي', base: 'Sharjah' }
+      jea: { n: 'Jebel Ali Port', s: 'Jebel Ali', base: 'Jebel Ali' },
+      khp: { n: 'Khalifa Port, Abu Dhabi', s: 'Khalifa Port', base: 'Khalifa Port' },
+      dwc: { n: 'Dubai South air cargo (DWC)', s: 'Dubai South', base: 'Dubai South' },
+      ghw: { n: 'Al Ghuwaifat border crossing', s: 'Al Ghuwaifat', base: 'Sharjah' }
     };
     var STAGES = ['Booked', 'In transit', 'Arrived at port', 'Customs clearance', 'Released', 'Delivered'];
     var TYPES = {
@@ -94,7 +92,6 @@
     var slotEn = function (i) { var s = SLOTS[i]; return rel(s[0]) + ', ' + s[1] + '–' + s[2]; };
     var slotLong = function (i) { var s = SLOTS[i]; return dLong(s[0]) + ', ' + s[1] + '–' + s[2]; };
     var slotL = function (i) { var s = SLOTS[i]; return relL(s[0]) + ', ' + s[1] + '–' + s[2]; };
-    var slotAr = function (i) { var s = SLOTS[i]; return 'يوم ' + dAr(s[0]) + ' من ' + s[1] + ' إلى ' + s[2]; };
 
     /* ---------------- shipments ---------------- */
     var L = function (hs, d, qty, u, p) { return { hs: hs, d: d, qty: qty, u: u, p: p }; };
@@ -112,34 +109,34 @@
     var dutyOf = function (s, type) { return r2(cif(s) * TYPES[type || s.customs.type].rate); };
 
     var SH = [
-      mk({ id: 'SD-24102', c: 'ge', mode: 'sea', from: 'Shanghai, China', fromAr: 'شنغهاي، الصين', pod: 'jea', stage: 5, etd: -26, eta: -6, po: 'GL-55120', invNo: 'EBD-2610-118', shipper: 'Eastbay Display Tech Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Pearl Meridian · V.218W', tdoc: 'BMLU2610873', inc: 'FOB',
+      mk({ id: 'SD-24102', c: 'ge', mode: 'sea', from: 'Shanghai, China', pod: 'jea', stage: 5, etd: -26, eta: -6, po: 'GL-55120', invNo: 'EBD-2610-118', shipper: 'Eastbay Display Tech Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Pearl Meridian · V.218W', tdoc: 'BMLU2610873', inc: 'FOB',
         conts: [['SDAU 410552-3', '40HC', '0975118']], lines: [L('8528.72', 'LED TV sets, 55 inch', 420, 'pcs', 280), L('8528.52', 'Computer monitors, 27 inch', 600, 'pcs', 115)], gw: 9120, pkgs: '1,020 cartons', frt: 3900, ins: 420,
         cu: { st: 'cleared', no: 'DEC-26-117940', rel: 'REL-26-55812', relOff: -5 }, dl: { st: 'done', truck: 'T2', off: -3, podBy: 'Khalid Al Suwaidi' } }),
-      mk({ id: 'SD-24105', c: 'dp', mode: 'sea', from: 'Ningbo, China', fromAr: 'نينغبو، الصين', pod: 'jea', stage: 4, etd: -24, eta: -3, po: 'DP-7702', invNo: 'CLP-26-4410', shipper: 'Coastline Leisure Products Co., Ltd.', carrier: 'Arabian Sea Shipping', voy: 'MV Gulf Venture · V.142W', tdoc: 'ASSU2610455', inc: 'FOB',
+      mk({ id: 'SD-24105', c: 'dp', mode: 'sea', from: 'Ningbo, China', pod: 'jea', stage: 4, etd: -24, eta: -3, po: 'DP-7702', invNo: 'CLP-26-4410', shipper: 'Coastline Leisure Products Co., Ltd.', carrier: 'Arabian Sea Shipping', voy: 'MV Gulf Venture · V.142W', tdoc: 'ASSU2610455', inc: 'FOB',
         conts: [['SDAU 433018-2', '40HC', '1120456'], ['SDAU 433291-6', '40HC', '1120457']], lines: [L('9401.79', 'Outdoor lounge sets, aluminium frame', 85, 'sets', 390), L('9403.20', 'Patio tables, metal', 120, 'pcs', 145)], gw: 11480, pkgs: '410 cartons', frt: 5600, ins: 190,
         cu: { st: 'cleared', no: 'DEC-26-118215', rel: 'REL-26-56104', relOff: -1 } }),
-      mk({ id: 'SD-24109', c: 'dp', mode: 'sea', from: 'Nansha, China', fromAr: 'نانشا، الصين', pod: 'jea', stage: 3, etd: -19, eta: -1, po: 'DP-7745', invNo: 'LHF-26-0744', shipper: 'Lumen Home Furniture Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Coral Dawn · V.608W', tdoc: 'BMLU2610998', inc: 'FOB',
+      mk({ id: 'SD-24109', c: 'dp', mode: 'sea', from: 'Nansha, China', pod: 'jea', stage: 3, etd: -19, eta: -1, po: 'DP-7745', invNo: 'LHF-26-0744', shipper: 'Lumen Home Furniture Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Coral Dawn · V.608W', tdoc: 'BMLU2610998', inc: 'FOB',
         conts: [['SDAU 471120-5', '40HC', '0979904']], lines: [L('9401.61', 'Upholstered sofas, wooden frame', 64, 'pcs', 520), L('9401.61', 'Upholstered armchairs, wooden frame', 96, 'pcs', 210)], gw: 6240, pkgs: '160 packages', frt: 2950, ins: 160,
         cu: { st: 'query', no: 'DEC-26-118377', query: { short: 'product catalogue needed to confirm HS 9401.61', text: 'Please provide a product catalogue showing the frame material and upholstery of the sofas and armchairs, to confirm classification under HS 9401.61.', need: 'Product catalogue', fromCust: true, got: null } } }),
-      mk({ id: 'SD-24111', c: 'of', mode: 'sea', from: 'Nhava Sheva, India', fromAr: 'نهافا شيفا، الهند', pod: 'jea', stage: 2, etd: -14, eta: 0, po: 'OF-3318', invNo: 'KAE/26/2291', shipper: 'Kaveri Agro Exports Pvt. Ltd.', carrier: 'Arabian Sea Shipping', voy: 'MV Indus Star · V.077W', tdoc: 'ASSU2611020', inc: 'FOB',
+      mk({ id: 'SD-24111', c: 'of', mode: 'sea', from: 'Nhava Sheva, India', pod: 'jea', stage: 2, etd: -14, eta: 0, po: 'OF-3318', invNo: 'KAE/26/2291', shipper: 'Kaveri Agro Exports Pvt. Ltd.', carrier: 'Arabian Sea Shipping', voy: 'MV Indus Star · V.077W', tdoc: 'ASSU2611020', inc: 'FOB',
         conts: [['GFLU 205514-9', '20GP', '2214410'], ['GFLU 205762-1', '20GP', '2214411']], lines: [L('1006.30', 'Basmati rice, 25 kg bags', 2000, 'bags', 24.5), L('0909.31', 'Cumin seeds, 10 kg bags', 400, 'bags', 38)], gw: 54400, pkgs: '2,400 bags', frt: 1850, ins: 140 }),
-      mk({ id: 'SD-24114', c: 'mm', mode: 'sea', from: 'Hamburg, Germany', fromAr: 'هامبورغ، ألمانيا', pod: 'khp', stage: 1, etd: -17, eta: 5, po: 'MM-0912', invNo: 'NMS-26-03318', shipper: 'Nordhafen Medical Supplies GmbH', carrier: 'Blue Meridian Line', voy: 'MV Northern Pearl · V.031E', tdoc: 'BMLU2610911', inc: 'FOB',
+      mk({ id: 'SD-24114', c: 'mm', mode: 'sea', from: 'Hamburg, Germany', pod: 'khp', stage: 1, etd: -17, eta: 5, po: 'MM-0912', invNo: 'NMS-26-03318', shipper: 'Nordhafen Medical Supplies GmbH', carrier: 'Blue Meridian Line', voy: 'MV Northern Pearl · V.031E', tdoc: 'BMLU2610911', inc: 'FOB',
         conts: [['SDAU 225870-4', '20GP', '0981102']], lines: [L('9018.31', 'Disposable syringes', 120000, 'pcs', 0.09), L('3005.90', 'Sterile wound dressings', 30000, 'pcs', 0.62), L('9402.90', 'Examination couches', 12, 'pcs', 1450)], gw: 7850, pkgs: '412 cartons', frt: 3100, ins: 210 }),
-      mk({ id: 'SD-24116', c: 'fa', mode: 'air', from: 'Frankfurt, Germany', fromAr: 'فرانكفورت، ألمانيا', pod: 'dwc', stage: 3, etd: -3, eta: -1, po: 'FA-2207', invNo: 'RBT-88104', shipper: 'Rhein Bremsen Technik GmbH', carrier: 'Skyport Cargo', voy: 'Flight SK 517', tdoc: 'AWB SKC-20447183', inc: 'FCA',
+      mk({ id: 'SD-24116', c: 'fa', mode: 'air', from: 'Frankfurt, Germany', pod: 'dwc', stage: 3, etd: -3, eta: -1, po: 'FA-2207', invNo: 'RBT-88104', shipper: 'Rhein Bremsen Technik GmbH', carrier: 'Skyport Cargo', voy: 'Flight SK 517', tdoc: 'AWB SKC-20447183', inc: 'FCA',
         conts: [['PMC 40418 SK', 'ULD pallet', '—'], ['PMC 40422 SK', 'ULD pallet', '—']], lines: [L('8708.30', 'Brake pads and discs', 2400, 'sets', 21), L('9031.80', 'Engine sensors', 800, 'pcs', 38)], gw: 3140, pkgs: '86 cartons', frt: 6200, ins: 240,
         cu: { st: 'submitted', no: 'DEC-26-118402' } }),
-      mk({ id: 'SD-24118', c: 'ge', mode: 'air', from: 'Shenzhen, China', fromAr: 'شنتشن، الصين', pod: 'dwc', stage: 2, etd: -2, eta: 0, po: 'GL-55188', invNo: 'PRA-26-7730', shipper: 'Pearl River Audio Co., Ltd.', carrier: 'Skyport Cargo', voy: 'Flight SK 288', tdoc: 'AWB SKC-20448215', inc: 'FCA',
+      mk({ id: 'SD-24118', c: 'ge', mode: 'air', from: 'Shenzhen, China', pod: 'dwc', stage: 2, etd: -2, eta: 0, po: 'GL-55188', invNo: 'PRA-26-7730', shipper: 'Pearl River Audio Co., Ltd.', carrier: 'Skyport Cargo', voy: 'Flight SK 288', tdoc: 'AWB SKC-20448215', inc: 'FCA',
         conts: [['PMC 51207 SK', 'ULD pallet', '—']], lines: [L('8518.30', 'Wireless earbuds', 3000, 'pcs', 14), L('8504.40', 'USB-C phone chargers', 5000, 'pcs', 4.2)], gw: 1860, pkgs: '124 cartons', frt: 4400, ins: 160,
         cu: { st: 'draft', by: 'Omar Haddad', at: '09:10' } }),
-      mk({ id: 'SD-24120', c: 'of', mode: 'road', from: 'Riyadh, Saudi Arabia', fromAr: 'الرياض، السعودية', pod: 'ghw', stage: 1, etd: -1, eta: 1, po: 'OF-3325', invNo: 'NVF-1147', shipper: 'Najd Valley Foods Co.', carrier: 'Peninsula Road Freight', voy: 'Truck KSA 7421 · reefer trailer', tdoc: 'CMR 26-04417', inc: 'DAP',
+      mk({ id: 'SD-24120', c: 'of', mode: 'road', from: 'Riyadh, Saudi Arabia', pod: 'ghw', stage: 1, etd: -1, eta: 1, po: 'OF-3325', invNo: 'NVF-1147', shipper: 'Najd Valley Foods Co.', carrier: 'Peninsula Road Freight', voy: 'Truck KSA 7421 · reefer trailer', tdoc: 'CMR 26-04417', inc: 'DAP',
         conts: [['KSA 7421', 'Reefer trailer', 'S-55120']], lines: [L('0804.10', 'Dates, packed 5 kg', 1200, 'cartons', 18), L('2009.89', 'Fruit juices', 2400, 'cartons', 7.5)], gw: 18600, pkgs: '3,600 cartons', frt: 2200, ins: 80 }),
-      mk({ id: 'SD-24122', c: 'mm', mode: 'air', from: 'Chennai, India', fromAr: 'تشيناي، الهند', pod: 'dwc', stage: 0, etd: 1, eta: 4, po: 'MM-0930', invNo: 'CHP/26/0418', shipper: 'Coromandel Healthcare Products Ltd.', carrier: 'Skyport Cargo', voy: 'Flight SK 644', tdoc: 'AWB SKC-20449002', inc: 'FCA',
+      mk({ id: 'SD-24122', c: 'mm', mode: 'air', from: 'Chennai, India', pod: 'dwc', stage: 0, etd: 1, eta: 4, po: 'MM-0930', invNo: 'CHP/26/0418', shipper: 'Coromandel Healthcare Products Ltd.', carrier: 'Skyport Cargo', voy: 'Flight SK 644', tdoc: 'AWB SKC-20449002', inc: 'FCA',
         conts: [['PMC 33018 SK', 'ULD pallet', '—']], lines: [L('4015.19', 'Nitrile examination gloves, box of 100', 8000, 'boxes', 4.1)], gw: 4200, pkgs: '800 cartons', frt: 2600, ins: 90 }),
-      mk({ id: 'SD-24124', c: 'dp', mode: 'sea', from: 'Istanbul, Türkiye', fromAr: 'إسطنبول، تركيا', pod: 'jea', stage: 1, etd: -12, eta: 9, po: 'DP-7760', invNo: 'BTH-2026-311', shipper: 'Bosphorus Textile Home A.S.', carrier: 'Arabian Sea Shipping', voy: 'MV Anatolia Bay · V.052S', tdoc: 'ASSU2610780', inc: 'FOB',
+      mk({ id: 'SD-24124', c: 'dp', mode: 'sea', from: 'Istanbul, Türkiye', pod: 'jea', stage: 1, etd: -12, eta: 9, po: 'DP-7760', invNo: 'BTH-2026-311', shipper: 'Bosphorus Textile Home A.S.', carrier: 'Arabian Sea Shipping', voy: 'MV Anatolia Bay · V.052S', tdoc: 'ASSU2610780', inc: 'FOB',
         conts: [['GFLU 418805-0', '40HC', '2213007']], lines: [L('5702.42', 'Machine-woven rugs', 380, 'pcs', 96), L('6304.93', 'Cushion covers', 2000, 'pcs', 4.8)], gw: 7300, pkgs: '210 bales', frt: 2700, ins: 150 }),
-      mk({ id: 'SD-24126', c: 'fa', mode: 'road', from: 'Dammam, Saudi Arabia', fromAr: 'الدمام، السعودية', pod: 'ghw', stage: 0, etd: 1, eta: 3, po: 'FA-2215', invNo: 'EPB-26-0907', shipper: 'Eastern Province Battery Industries', carrier: 'Peninsula Road Freight', voy: 'Truck KSA 6610 · flatbed', tdoc: 'CMR 26-04452', inc: 'DAP', dg: true,
+      mk({ id: 'SD-24126', c: 'fa', mode: 'road', from: 'Dammam, Saudi Arabia', pod: 'ghw', stage: 0, etd: 1, eta: 3, po: 'FA-2215', invNo: 'EPB-26-0907', shipper: 'Eastern Province Battery Industries', carrier: 'Peninsula Road Freight', voy: 'Truck KSA 6610 · flatbed', tdoc: 'CMR 26-04452', inc: 'DAP', dg: true,
         conts: [['KSA 6610', 'Flatbed trailer', 'S-55187']], lines: [L('8507.10', 'Lead-acid starter batteries', 640, 'pcs', 62)], gw: 14100, pkgs: '40 pallets', frt: 1650, ins: 110 }),
-      mk({ id: 'SD-24128', c: 'ge', mode: 'sea', from: 'Busan, South Korea', fromAr: 'بوسان، كوريا الجنوبية', pod: 'jea', stage: 4, etd: -21, eta: -2, po: 'GL-55161', invNo: 'HBC-26-1180', shipper: 'Hanbit Computing Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Pearl Meridian · V.219W', tdoc: 'BMLU2610940', inc: 'FOB',
+      mk({ id: 'SD-24128', c: 'ge', mode: 'sea', from: 'Busan, South Korea', pod: 'jea', stage: 4, etd: -21, eta: -2, po: 'GL-55161', invNo: 'HBC-26-1180', shipper: 'Hanbit Computing Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Pearl Meridian · V.219W', tdoc: 'BMLU2610940', inc: 'FOB',
         conts: [['SDAU 452019-8', '40HC', '0977815']], lines: [L('8471.30', 'Laptop computers', 600, 'pcs', 395)], gw: 5400, pkgs: '600 cartons', frt: 2800, ins: 520,
         cu: { st: 'cleared', no: 'DEC-26-118290', rel: 'REL-26-56077', relOff: -1 }, dl: { st: 'out', truck: 'T1', slot: 0 } })
     ];
@@ -147,7 +144,7 @@
 
     /* the shipment hidden in the sample e-mail (created by AI intake) */
     var NEWID = 'SD-24131';
-    var NEWT = { id: NEWID, c: 'dp', mode: 'sea', from: 'Nansha, China', fromAr: 'نانشا، الصين', pod: 'jea', stage: 2, etd: -18, eta: 0, po: 'DP-7781', invNo: 'LHF-26-0781', shipper: 'Lumen Home Furniture Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Coral Horizon · V.611W', tdoc: 'BMLU2611042', inc: 'FOB',
+    var NEWT = { id: NEWID, c: 'dp', mode: 'sea', from: 'Nansha, China', pod: 'jea', stage: 2, etd: -18, eta: 0, po: 'DP-7781', invNo: 'LHF-26-0781', shipper: 'Lumen Home Furniture Co., Ltd.', carrier: 'Blue Meridian Line', voy: 'MV Coral Horizon · V.611W', tdoc: 'BMLU2611042', inc: 'FOB',
       conts: [['SDAU 482193-7', '40HC', '0981432'], ['SDAU 482417-0', '40HC', '0981433']], lines: [L('9403.60', 'Solid wood dining tables', 60, 'pcs', 420), L('9401.61', 'Upholstered dining chairs', 240, 'pcs', 68), L('9403.60', 'Sideboards, wooden', 30, 'pcs', 310)],
       gw: 8640, ciGw: 8460, pkgs: '268 cartons', frt: 4200, ins: 180 };
 
@@ -168,48 +165,41 @@
     }
     SH.forEach(seed);
 
-    /* ---------------- customer messages (English + Arabic) ---------------- */
+    /* ---------------- customer messages ---------------- */
     function msgFor(s) {
       var c = CUST[s.c], p = PORT[s.pod], cu = s.customs, id = s.id, po = s.po, kind;
-      var en = 'Hello ' + c.first + ', ', ar = 'مرحباً ' + c.firstAr + '، ';
+      var en = 'Hello ' + c.first + ', ';
       if (s.stage === 0) {
         kind = 'Booking confirmed';
         en += 'your shipment ' + id + ' (PO ' + po + ') is booked with ' + s.carrier + '. Planned departure from ' + s.from + ': ' + dLong(s.etd) + '. Expected arrival at ' + p.n + ': ' + dLong(s.eta) + '.';
-        ar += 'تم حجز شحنتكم ' + iso(id) + ' (أمر الشراء ' + iso(po) + '). المغادرة المخططة من ' + s.fromAr + ': ' + dAr(s.etd) + '. الوصول المتوقع إلى ' + p.ar + ': ' + dAr(s.eta) + '.';
       } else if (s.stage === 1) {
         kind = 'In transit';
         en += 'your shipment ' + id + ' (PO ' + po + ') is on its way from ' + s.from + '. Expected arrival at ' + p.n + ': ' + dLong(s.eta) + '. We will update you on arrival.';
-        ar += 'شحنتكم ' + iso(id) + ' (أمر الشراء ' + iso(po) + ') في الطريق من ' + s.fromAr + '. الوصول المتوقع إلى ' + p.ar + ': ' + dAr(s.eta) + '. سنبلغكم عند الوصول.';
       } else if (s.stage === 2) {
         kind = 'Arrived';
         en += 'your shipment ' + id + ' (PO ' + po + ') arrived at ' + p.n + ' on ' + dLong(s.eta) + '. We are now preparing customs clearance and will keep you updated.';
-        ar += 'وصلت شحنتكم ' + iso(id) + ' (أمر الشراء ' + iso(po) + ') إلى ' + p.ar + ' بتاريخ ' + dAr(s.eta) + '. نعمل الآن على إجراءات التخليص الجمركي وسنوافيكم بالمستجدات.';
       } else if (s.stage === 3 && cu.st === 'query') {
         var need = cu.query.fromCust && !cu.query.got;
         kind = 'Customs query';
         en += 'customs has asked for more information on shipment ' + id + '. We are handling it' + (need ? ' and need the ' + cu.query.need.toLowerCase() + ' from you. Please upload it in the customer portal' : '') + '. We will confirm as soon as it is released.';
-        ar += 'طلبت الجمارك معلومات إضافية بخصوص شحنتكم ' + iso(id) + '. نحن نتابع الطلب' + (need ? '، ونرجو رفع المستند المطلوب عبر بوابة العملاء' : '') + '. سنؤكد لكم فور الإفراج عنها.';
       } else if (s.stage === 3) {
         kind = 'In customs';
         en += 'shipment ' + id + ' (PO ' + po + ') is in customs clearance at ' + p.n + '. We will let you know as soon as it is released.';
-        ar += 'شحنتكم ' + iso(id) + ' (أمر الشراء ' + iso(po) + ') قيد التخليص الجمركي في ' + p.ar + '. سنبلغكم فور الإفراج عنها.';
       } else if (s.stage === 4) {
         kind = 'Released';
         en += 'good news: shipment ' + id + ' (PO ' + po + ') has cleared customs and is released at ' + p.n + '. ';
-        ar += 'تم التخليص الجمركي لشحنتكم ' + iso(id) + ' (أمر الشراء ' + iso(po) + ') والإفراج عنها في ' + p.ar + '. ';
-        if (s.del.st === 'out') { kind = 'Out for delivery'; en += 'It is on its way to ' + c.wh + ' now.'; ar += 'الشحنة في الطريق الآن إلى ' + c.whAr + '.'; }
-        else if (s.del.st === 'scheduled') { kind = 'Delivery scheduled'; en += 'Delivery to ' + c.wh + ' is planned for ' + slotLong(s.del.slot) + '.'; ar += 'التوصيل إلى ' + c.whAr + ' مقرر ' + slotAr(s.del.slot) + '.'; }
-        else { en += 'We will confirm the delivery slot to ' + c.wh + ' shortly.'; ar += 'سنؤكد لكم موعد التوصيل إلى ' + c.whAr + ' قريباً.'; }
+        if (s.del.st === 'out') { kind = 'Out for delivery'; en += 'It is on its way to ' + c.wh + ' now.'; }
+        else if (s.del.st === 'scheduled') { kind = 'Delivery scheduled'; en += 'Delivery to ' + c.wh + ' is planned for ' + slotLong(s.del.slot) + '.'; }
+        else { en += 'We will confirm the delivery slot to ' + c.wh + ' shortly.'; }
       } else {
         kind = 'Delivered';
         en += 'shipment ' + id + ' (PO ' + po + ') was delivered to ' + c.wh + ' on ' + dLong(s.del.off) + '. The signed proof of delivery is in your customer portal. Thank you for shipping with Harbourline.';
-        ar += 'تم تسليم شحنتكم ' + iso(id) + ' (أمر الشراء ' + iso(po) + ') إلى ' + c.whAr + ' بتاريخ ' + dAr(s.del.off) + '. إثبات التسليم الموقّع متاح في بوابة العملاء. شكراً لتعاملكم مع هاربورلاين.';
       }
-      return { kind: kind, en: en + '\n— Omar, Harbourline Forwarding', ar: ar + '\n— عمر، هاربورلاين للشحن' };
+      return { kind: kind, en: en + '\n— Omar, Harbourline Forwarding' };
     }
     [['SD-24105', -1, '15:10', 'wa'], ['SD-24109', 0, '09:20', 'mail'], ['SD-24124', -11, '10:05', 'wa'], ['SD-24102', -3, '11:40', 'mail'], ['SD-24128', 0, '14:45', 'wa']].forEach(function (x) {
       var s = ship(x[0]), m = msgFor(s);
-      s.updates.push({ off: x[1], time: x[2], ch: x[3], kind: m.kind, en: m.en, ar: m.ar, by: 'Omar Haddad' });
+      s.updates.push({ off: x[1], time: x[2], ch: x[3], kind: m.kind, en: m.en, by: 'Omar Haddad' });
     });
 
     /* ---------------- invoices (to importers) ---------------- */
@@ -276,7 +266,7 @@
       return { name: 'Service agreement 2026 – ' + c.short + '.pdf', type: 'pdf', folder: 'Contracts', cust: c.id, linked: c.name, owner: 'Michael Brown', status: 'Signed', date: dLong(-120), title: 'Forwarding and customs services agreement', company: FWD,
         meta: [['Customer', c.name], ['Term', 'Jan 1 – Dec 31, 2026'], ['Payment', '30 days net']],
         sections: [{ h: 'Scope', lines: ['Sea, air and road freight to the UAE', 'Customs clearance as licensed broker (sample)', 'Last-mile delivery to ' + c.wh, 'Duties paid on the customer’s behalf are re-invoiced at cost'] },
-          { h: 'Service levels', p: 'Shipment status updates in English and Arabic at every milestone. Customer portal access for documents and invoices.' }] };
+          { h: 'Service levels', p: 'Shipment status updates at every milestone. Customer portal access for documents and invoices.' }] };
     }
     var DOCS = [];
     SH.forEach(function (s) {
@@ -346,7 +336,7 @@
     /* ---------------- shell: roles, guide, nav ---------------- */
     var nav = q('.fx-nav'), main = q('.fx-main'), drawer = q('.fx-drawer'), scrim = q('.fx-scrim');
     var role = 'coord', view = 'home', openId = null, dTab = 'ov', lastFocus = null;
-    var ui = { layout: 'board', q: '', mode: 'all', cust: 'all', stage: 'all', eta: 'all', qtab: 'review', upd: 'SD-24105', ch: 'wa', gen: null, genBusy: false, lang: 'en', pf: 'active' };
+    var ui = { layout: 'board', q: '', mode: 'all', cust: 'all', stage: 'all', eta: 'all', qtab: 'review', upd: 'SD-24105', ch: 'wa', gen: null, genBusy: false, pf: 'active' };
 
     var guide = SDA.guide(q('.fx-guide'), {
       title: 'From shipping documents to an informed importer', demoId: 'demo-freight',
@@ -355,7 +345,7 @@
         { id: 'intake', text: 'As <b>Omar</b>, open <b>AI intake</b>, import the shipper’s documents, confirm the flagged differences and create the shipment' },
         { id: 'decl', text: 'Create the customs declaration for ' + NEWID + ' and send it to the broker' },
         { id: 'customs', text: 'As <b>Rajesh</b> (customs broker), approve and submit it, then answer the customs query' },
-        { id: 'update', text: 'As <b>Omar</b>, send Fatima the update for ' + NEWID + ' in English and Arabic' },
+        { id: 'update', text: 'As <b>Omar</b>, send Fatima the update for ' + NEWID },
         { id: 'customer', text: 'As <b>Fatima</b> (customer), open ' + NEWID + ' and view its documents' }
       ]
     });
@@ -627,11 +617,10 @@
         '<section class="panel"><h4 class="fx-h4">Fleet today</h4><ul class="fx-fleet">' + TRUCKS.map(function (t) { var b = busyOn(t); return '<li><span class="fx-av' + (b ? ' busy' : '') + '">' + IC.truck + '</span><span class="fx-li-b"><b>' + esc(t.plate) + '</b><small>' + esc(t.driver) + ' · ' + esc(t.kind) + ' · ' + esc(t.base) + '</small></span>' + (b ? '<span class="pill p-warn">' + b.id + '</span>' : '<span class="pill p-ok">Available</span>') + '</li>'; }).join('') + '</ul></section></div>';
     }
 
-    /* customer updates (bilingual) */
-    function bubble(u, s, lang) {
-      var both = !lang || lang === 'both';
+    /* customer updates */
+    function bubble(u, s) {
       return '<article class="fx-msgc"><div class="fx-msgc-h"><span class="fx-ch">' + (u.ch === 'wa' ? IC.phone + 'WhatsApp' : IC.mail + 'E-mail') + '</span><b>' + s.id + ' · ' + esc(u.kind) + '</b><small>' + rel(u.off) + ', ' + esc(u.time) + '</small></div>' +
-        '<div class="fx-bi' + (both ? '' : ' one') + '">' + (both || lang === 'en' ? '<p lang="en" dir="ltr">' + esc(u.en).replace(/\n/g, '<br>') + '</p>' : '') + (both || lang === 'ar' ? '<p class="fx-ar" lang="ar" dir="rtl">' + esc(u.ar).replace(/\n/g, '<br>') + '</p>' : '') + '</div></article>';
+        '<div class="fx-bi one"><p>' + esc(u.en).replace(/\n/g, '<br>') + '</p></div></article>';
     }
     function vUpdates() {
       var s = ship(ui.upd) || SH[0], c = CUST[s.c], g = ui.gen && ui.gen.id === s.id ? ui.gen : null;
@@ -642,16 +631,15 @@
       var comp = '<div class="fx-to"><span class="fx-av">' + initials(c.contact) + '</span><span class="fx-li-b"><b>' + esc(c.contact) + '</b><small>' + esc(c.name) + ' · ' + esc(ui.ch === 'wa' ? c.phone : c.mail) + '</small></span>' +
         '<div class="fx-seg" role="group" aria-label="Channel"><button type="button" data-a="ch" data-c="wa" aria-pressed="' + (ui.ch === 'wa') + '">' + IC.phone + 'WhatsApp</button><button type="button" data-a="ch" data-c="mail" aria-pressed="' + (ui.ch === 'mail') + '">' + IC.mail + 'E-mail</button></div></div>' +
         '<div class="fx-ctx">' + modeTag(s) + '<span class="fx-li-b"><b>' + s.id + ' · ' + STAGES[s.stage] + '</b><small>' + route(s) + ' · ' + etaTxt(s) + (s.customs.st !== 'none' ? ' · customs: ' + s.customs.st : '') + '</small></span></div>';
-      if (ui.genBusy) comp += '<div class="fx-think" role="status"><i></i><i></i><i></i>AI (simulated) is writing the update in English and Arabic…</div>';
+      if (ui.genBusy) comp += '<div class="fx-think" role="status"><i></i><i></i><i></i>AI (simulated) is writing the update…</div>';
       else if (!g) comp += '<div class="btn-row">' + btn('gen', IC.spark + 'Write update with AI (simulated)', 'btn-ink') + '</div><p class="note">Uses the live shipment data: stage, ETA, customs status and delivery slot.</p>';
       else {
-        var idEn = uidf(), idAr = uidf();
-        comp += '<div class="fx-bi edit"><label for="' + idEn + '"><span>English</span><textarea id="' + idEn + '" data-g="en" rows="6" lang="en" dir="ltr">' + esc(g.en) + '</textarea></label>' +
-          '<label for="' + idAr + '" class="fx-ar-l"><span>العربية · Arabic</span><textarea id="' + idAr + '" data-g="ar" rows="6" lang="ar" dir="rtl" class="fx-ar">' + esc(g.ar) + '</textarea></label></div>' +
-          aiNote('Drafted by AI (simulated) as “' + esc(g.kind) + '”. Edit if needed. In production a team member reviews the Arabic text before it goes out.') +
+        var idEn = uidf();
+        comp += '<div class="fx-bi one edit"><label for="' + idEn + '"><span>Message</span><textarea id="' + idEn + '" data-g="en" rows="6">' + esc(g.en) + '</textarea></label></div>' +
+          aiNote('Drafted by AI (simulated) as “' + esc(g.kind) + '”. Edit if needed before it goes out.') +
           '<div class="btn-row">' + btn('send', (ui.ch === 'wa' ? IC.phone + 'Send via WhatsApp' : IC.mail + 'Send by e-mail') + ' (simulated, not sent)', 'btn-ink') + btn('gen', 'Rewrite', 'btn-ghost') + '</div>';
       }
-      return head('Customer updates', 'Pick a shipment. AI (simulated) writes the status message in English and Arabic from the live shipment data.') +
+      return head('Customer updates', 'Pick a shipment. AI (simulated) writes the status message from the live shipment data.') +
         '<div class="fx-upd"><section class="panel fx-upd-l"><h4 class="fx-h4">Shipments</h4><div class="fx-picks" role="radiogroup" aria-label="Shipment">' + list.map(function (x) {
           return '<button type="button" role="radio" aria-checked="' + (x.id === s.id) + '" data-a="pick" data-id="' + x.id + '">' + modeTag(x, true) + '<span class="fx-li-b"><b>' + x.id + ' · ' + esc(CUST[x.c].short) + '</b><small>' + STAGES[x.stage] + (x.updates.length ? ' · last update ' + relL(x.updates[x.updates.length - 1].off) : ' · no updates yet') + '</small></span></button>';
         }).join('') + '</div></section><section class="panel fx-upd-r"><h4 class="fx-h4">New update</h4>' + comp + '</section></div>' +
@@ -697,8 +685,7 @@
     /* ---------------- views: customer portal ---------------- */
     function portalHead(title) {
       var c = CUST[MYC];
-      return '<div class="fx-ph"><div><span class="fx-ph-k">' + IC.building + 'Importer portal · ' + FWD + '</span><h3>' + title + '</h3><p>' + esc(c.name) + ' · importer code ' + c.code + ' · ' + esc(c.zone) + '</p></div>' +
-        '<div class="fx-seg" role="group" aria-label="Message language"><button type="button" data-a="lang" data-l="en" aria-pressed="' + (ui.lang === 'en') + '">English</button><button type="button" data-a="lang" data-l="ar" aria-pressed="' + (ui.lang === 'ar') + '" lang="ar">العربية</button><button type="button" data-a="lang" data-l="both" aria-pressed="' + (ui.lang === 'both') + '">Both</button></div></div>';
+      return '<div class="fx-ph"><div><span class="fx-ph-k">' + IC.building + 'Importer portal · ' + FWD + '</span><h3>' + title + '</h3><p>' + esc(c.name) + ' · importer code ' + c.code + ' · ' + esc(c.zone) + '</p></div></div>';
     }
     function needBox(s) {
       if (!custNeed(s)) return '';
@@ -716,7 +703,7 @@
           var u = s.updates[s.updates.length - 1], inv = INV.filter(function (v) { return v.ship === s.id; })[0];
           return '<article class="fx-sc' + (s.id === NEWID ? ' new' : '') + '"><div class="fx-sc-h">' + modeTag(s) + '<span class="fx-li-b"><b>' + s.id + ' · PO ' + s.po + '</b><small>' + esc(s.shipper) + ' · ' + esc(s.from) + ' → ' + esc(PORT[s.pod].n) + '</small></span><span class="fx-eta"><b>' + (s.stage === 5 ? rel(s.del.off) : rel(s.eta)) + '</b><small>' + (s.stage === 5 ? 'delivered' : s.stage >= 2 ? 'arrived' : 'ETA') + '</small></span></div>' +
             trk(s) + needBox(s) +
-            (u ? '<div class="fx-sc-u"><span class="fx-ch">' + (u.ch === 'wa' ? IC.phone : IC.mail) + 'Latest update · ' + rel(u.off) + ', ' + esc(u.time) + '</span>' + (ui.lang !== 'ar' ? '<p lang="en">' + esc(u.en).replace(/\n/g, '<br>') + '</p>' : '') + (ui.lang !== 'en' ? '<p class="fx-ar" lang="ar" dir="rtl">' + esc(u.ar).replace(/\n/g, '<br>') + '</p>' : '') + '</div>' : '') +
+            (u ? '<div class="fx-sc-u"><span class="fx-ch">' + (u.ch === 'wa' ? IC.phone : IC.mail) + 'Latest update · ' + rel(u.off) + ', ' + esc(u.time) + '</span><p>' + esc(u.en).replace(/\n/g, '<br>') + '</p></div>' : '') +
             '<div class="btn-row"><button type="button" class="btn btn-ghost btn-sm" data-open="' + s.id + '">' + IC.eye + 'Details</button><button type="button" class="btn btn-ghost btn-sm" data-open="' + s.id + '" data-tab="docs">' + IC.folder + 'Documents</button>' + (inv ? btn('inv-dl', IC.download + 'Invoice', 'btn-ghost', ' data-id="' + inv.id + '"') : '') + '</div></article>';
         }).join('') : empty('No shipments in this view.')) + '</div>';
     }
@@ -724,7 +711,7 @@
       var all = [];
       SH.filter(function (s) { return s.c === MYC; }).forEach(function (s) { s.updates.forEach(function (u) { all.push([u, s]); }); });
       all.sort(function (a, b) { return b[0].off - a[0].off || (b[0].time > a[0].time ? 1 : -1); });
-      return portalHead('Updates from Harbourline') + '<p class="fx-sub fx-gap">Every milestone message we sent you by WhatsApp or e-mail, in English and Arabic.</p><div class="fx-stack">' + (all.length ? all.map(function (h) { return bubble(h[0], h[1], ui.lang); }).join('') : empty('No updates yet.')) + '</div>';
+      return portalHead('Updates from Harbourline') + '<p class="fx-sub fx-gap">Every milestone message we sent you by WhatsApp or e-mail.</p><div class="fx-stack">' + (all.length ? all.map(function (h) { return bubble(h[0], h[1]); }).join('') : empty('No updates yet.')) + '</div>';
     }
     function invDoc(v) {
       var c = CUST[v.c];
@@ -812,7 +799,7 @@
         else body = '<dl class="fx-dl"><div><dt>Truck</dt><dd>' + esc(t.plate) + '<small>' + esc(t.kind) + '</small></dd></div><div><dt>Driver</dt><dd>' + esc(t.driver) + '</dd></div><div><dt>Slot</dt><dd>' + (s.del.slot != null ? esc(slotEn(s.del.slot)) : rel(s.del.off)) + '</dd></div><div><dt>Status</dt><dd>' + (s.del.st === 'done' ? 'Delivered' : s.del.st === 'out' ? 'On the road' : 'Scheduled') + '</dd></div><div class="wide"><dt>Deliver to</dt><dd>' + esc(c.wh) + '</dd></div></dl>' +
           (s.del.st === 'done' ? '<h5 class="fx-h5">Proof of delivery</h5><figure class="fx-podimg"><img src="' + SDA.art('signature', 'Received by ' + s.del.podBy) + '" alt="Signature of ' + esc(s.del.podBy) + '"><figcaption>Signed by ' + esc(s.del.podBy) + ' · ' + rel(s.del.off) + '</figcaption></figure>' : '');
       } else {
-        body = s.updates.length ? '<div class="fx-stack">' + s.updates.slice().reverse().map(function (u) { return bubble(u, s, role === 'customer' ? ui.lang : 'both'); }).join('') + '</div>' : '<p class="note">No updates sent yet.</p>';
+        body = s.updates.length ? '<div class="fx-stack">' + s.updates.slice().reverse().map(function (u) { return bubble(u, s); }).join('') + '</div>' : '<p class="note">No updates sent yet.</p>';
         if (role === 'coord') body += '<div class="btn-row">' + btn('update', IC.msg + 'Write a new update', 'btn-ink', ' data-id="' + s.id + '"') + '</div>';
       }
       drawer.innerHTML = '<div class="fx-d-h"><span class="fx-d-id">' + modeTag(s, true) + s.id + ' · PO ' + s.po + '</span><button type="button" class="sda-x fx-d-x" data-close-d aria-label="Close shipment details">' + IC.close + '</button></div>' +
@@ -1093,13 +1080,13 @@
     }
     function generate() {
       var s = ship(ui.upd); ui.genBusy = true; ui.gen = null; render();
-      ctx.later(SDA.reduce ? 50 : 900, function () { var m = msgFor(s); ui.genBusy = false; ui.gen = { id: s.id, kind: m.kind, en: m.en, ar: m.ar }; render(); var t = q('[data-g="en"]', main); if (t) t.focus({ preventScroll: true }); });
+      ctx.later(SDA.reduce ? 50 : 900, function () { var m = msgFor(s); ui.genBusy = false; ui.gen = { id: s.id, kind: m.kind, en: m.en }; render(); var t = q('[data-g="en"]', main); if (t) t.focus({ preventScroll: true }); });
     }
     function sendUpdate() {
-      var s = ship(ui.upd), g = ui.gen, en = q('[data-g="en"]', main).value.trim(), ar = q('[data-g="ar"]', main).value.trim();
-      if (!en || !ar) { toast('Both the English and the Arabic text are needed.', 'warn'); return; }
-      s.updates.push({ off: 0, time: nowT(), ch: ui.ch, kind: g.kind, en: en, ar: ar, by: ME.coord });
-      tlAdd(s, 'Customer update sent in English and Arabic via ' + (ui.ch === 'wa' ? 'WhatsApp' : 'e-mail') + ' (simulated, not sent)', ME.coord);
+      var s = ship(ui.upd), g = ui.gen, en = q('[data-g="en"]', main).value.trim();
+      if (!en) { toast('Write the message first.', 'warn'); return; }
+      s.updates.push({ off: 0, time: nowT(), ch: ui.ch, kind: g.kind, en: en, by: ME.coord });
+      tlAdd(s, 'Customer update sent via ' + (ui.ch === 'wa' ? 'WhatsApp' : 'e-mail') + ' (simulated, not sent)', ME.coord);
       if (s.id === NEWID) guide.done('update');
       ui.gen = null; render();
       toast('Update for ' + s.id + ' sent to ' + CUST[s.c].contact + ' (simulated, not sent)');
@@ -1133,7 +1120,6 @@
         case 'gen': generate(); break;
         case 'send': sendUpdate(); break;
         case 'qtab': ui.qtab = b.dataset.t; render(); q('[data-a="qtab"][data-t="' + ui.qtab + '"]', main).focus(); break;
-        case 'lang': ui.lang = b.dataset.l; render(); var lb = q('[data-a="lang"][data-l="' + ui.lang + '"]', main); if (lb) lb.focus({ preventScroll: true }); break;
         case 'pf': ui.pf = b.dataset.p; render(); break;
         case 'cup-sample': custUpload(s, null); break;
         case 'inv-dl': invoiceFile(find(INV, b.dataset.id)); break;

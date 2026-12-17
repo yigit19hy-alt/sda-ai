@@ -13,13 +13,13 @@ dict(slug="software-development-cost-uae", date="2026-12-02",
   h1="How much does software development cost in Dubai and the UAE?",
   lede="A plain price guide in AED for 2026: what custom software, web applications and mobile apps cost to build, what they cost to run and which decisions move the budget.",
   takeaways=["Focused custom software and mobile app projects start from about AED 11,900 (excl. VAT); larger platforms reach six figures.",
-             "Integrations, user roles, languages and the number of screens drive the price far more than the technology.",
+             "Integrations, user roles and the number of screens drive the price far more than the technology.",
              "Budget for running costs from about AED 1,100 per month for hosting, monitoring and updates.",
              "A fixed price after a pilot protects your budget better than an open hourly contract."],
   topics=["custom-software", "mobile-apps", "software-development-dubai", "software-development-uae", "dubai", "data-management"],
   body="""
 <h2>The short answer</h2>
-<p>A focused piece of custom software, such as an internal tool that replaces a spreadsheet process or a simple customer portal, starts at around AED 11,900 for the build. A product with several user roles, integrations to your ERP and a mobile app costs a multiple of that. Large platforms with many integrations, several languages and high security requirements reach six figures in AED.</p>
+<p>A focused piece of custom software, such as an internal tool that replaces a spreadsheet process or a simple customer portal, starts at around AED 11,900 for the build. A product with several user roles, integrations to your ERP and a mobile app costs a multiple of that. Large platforms with many integrations and high security requirements reach six figures in AED.</p>
 <p>The range is wide because "software" covers very different things. The useful question is not what software costs in general, but what the first version that solves your problem costs. That number is usually much smaller than the budget for the full vision.</p>
 
 <h2>Typical starting prices in AED</h2>
@@ -40,7 +40,6 @@ dict(slug="software-development-cost-uae", date="2026-12-02",
 <li><b>Integrations:</b> every system the software must talk to, such as SAP, a CRM, a payment provider or a government service, adds design, testing and security work.</li>
 <li><b>User roles and permissions:</b> software for one team is simple. Software for customers, suppliers, managers and auditors, each with different rights, is not.</li>
 <li><b>Number of screens and workflows:</b> the more steps and special cases you automate, the more there is to build and test.</li>
-<li><b>Languages:</b> Arabic and English side by side mean two sets of texts and right-to-left layouts that have to be tested properly.</li>
 <li><b>Mobile and offline:</b> an app that works without a signal on a site or in a warehouse needs careful data synchronisation.</li>
 <li><b>Security and compliance:</b> single sign-on, audit trails, hosting inside the UAE and data protection reviews add effort, and they are worth it.</li>
 </ul>
@@ -77,9 +76,9 @@ dict(slug="software-development-cost-uae", date="2026-12-02",
 
 dict(slug="choose-software-development-company-dubai", date="2026-12-02",
   title="How to Choose a Software Company in Dubai",
-  meta="Eight checks before you hire a software development company in Dubai: working software, the team behind it, fixed prices, code ownership, hosting and support.",
+  meta="Seven checks before you hire a software development company in Dubai: working software, the team behind it, fixed prices, code ownership, hosting and support.",
   h1="How to choose a software development company in Dubai",
-  lede="Hundreds of companies in Dubai offer software development. These eight checks show you within a week or two which of them will deliver software your team actually uses.",
+  lede="Hundreds of companies in Dubai offer software development. These seven checks show you within a week or two which of them will deliver software your team actually uses.",
   takeaways=["Judge working software, not presentations: ask for a demo you can click through or a pilot.",
              "Find out who will really build your software, and talk to those people before you sign.",
              "Insist on a fixed price with a clear scope, and on owning the source code.",
@@ -99,7 +98,7 @@ dict(slug="choose-software-development-company-dubai", date="2026-12-02",
 <p>A good partner asks how the work is done today, who does it and where it goes wrong, before talking about technology. If the first meeting is only about frameworks and features, expect software that matches the specification and misses the point.</p>
 
 <h2>4. How is the price set?</h2>
-<p>Ask for a fixed price once the scope is clear, and for a written list of what it includes: design, integrations, languages, testing, training and revisions. With hourly contracts, ask for an estimate and how overruns are handled. Check for per-user fees that grow with your team.</p>
+<p>Ask for a fixed price once the scope is clear, and for a written list of what it includes: design, integrations, testing, training and revisions. With hourly contracts, ask for an estimate and how overruns are handled. Check for per-user fees that grow with your team.</p>
 
 <h2>5. Who owns the code?</h2>
 <p>You should own the source code, the designs and the documentation of software built for you, and get access to the repository. Without that you depend on one supplier for every future change.</p>
@@ -107,10 +106,7 @@ dict(slug="choose-software-development-company-dubai", date="2026-12-02",
 <h2>6. Where does it run, and is your data protected?</h2>
 <p>Ask where the software is hosted, whether hosting inside the UAE is possible, who can access your data and how backups work. If you are licensed in DIFC or ADGM, ask how their data protection rules are covered. If the software issues invoices, ask about the UAE e-invoicing rules that start in 2027.</p>
 
-<h2>7. Does it work in Arabic?</h2>
-<p>If customers or staff use Arabic, see a real right-to-left screen from a past project. Arabic added at the end of a project usually looks like it.</p>
-
-<h2>8. What happens after launch?</h2>
+<h2>7. What happens after launch?</h2>
 <p>Software needs hosting, monitoring, security updates and small improvements. Ask for the monthly cost, the response times and what happens if you want to move to another supplier later.</p>
 
 <h2>A quick way to compare</h2>
@@ -118,7 +114,7 @@ dict(slug="choose-software-development-company-dubai", date="2026-12-02",
 <p>You can run this test with us: <a href="{r}contact.html">request a free pilot</a>, <a href="{r}use-cases/index.html">try our live demos</a> or read what <a href="{r}insights/software-development-cost-uae.html">software development costs in Dubai and the UAE</a>.</p>
 """,
   faq=[("How many software companies are there in Dubai?", "Public directories list several hundred software development companies serving Dubai, from small studios to large outsourcing firms. That is why a practical test, such as a pilot, is the fastest way to compare them."),
-       ("Should we choose a local or an offshore software company?", "Both can work. A company based in the UAE is easier to meet, contracts under local law and knows local requirements such as Arabic, VAT and data protection rules. What matters most is that you can talk directly to the people who build your software."),
+       ("Should we choose a local or an offshore software company?", "Both can work. A company based in the UAE is easier to meet, contracts under local law and knows local requirements such as VAT and data protection rules. What matters most is that you can talk directly to the people who build your software."),
        ("What should a software development contract include?", "Scope, fixed price or rates, timeline, what counts as accepted, ownership of code and data, confidentiality, hosting and support terms, and what happens if either side ends the project.")]),
 
 dict(slug="ai-agent-cost-uae", date="2026-11-11", updated="2026-12-17",
@@ -127,7 +123,7 @@ dict(slug="ai-agent-cost-uae", date="2026-11-11", updated="2026-12-17",
   h1="How much does an AI agent cost in the UAE?",
   lede="A practical price guide in AED for 2026: what you pay to build an AI agent, what it costs to run, and which decisions move the price up or down.",
   takeaways=["Typical AI agent projects in the UAE start around AED 13,900, workflow automations around AED 11,900 (excl. VAT).",
-             "Integrations, languages, channels and guardrails drive the price far more than the AI model itself.",
+             "Integrations, channels and guardrails drive the price far more than the AI model itself.",
              "Plan for running costs: hosting and support from about AED 1,100 per month, plus AI model usage by volume.",
              "Start with a free or small pilot on your own data before you sign a large contract."],
   topics=["ai-agents", "workflow-automation", "whatsapp-ai-chatbot", "dubai", "ai-voice-agent", "ai-knowledge-assistant", "ai-consulting"],
@@ -154,8 +150,8 @@ dict(slug="ai-agent-cost-uae", date="2026-11-11", updated="2026-12-17",
 <p>The biggest cost driver is almost always the number and type of systems the agent must talk to. Reading from a website is easy. Writing orders into SAP S/4HANA, checking stock in a warehouse system and updating a CRM each need secure, tested interfaces. Every additional system adds effort for development, testing and security review.</p>
 <h3>2. Actions, not only answers</h3>
 <p>An agent that only answers questions is cheaper than one that acts. As soon as the agent creates, changes or approves something, you need permissions, approval steps, logging and a way for a human to take over.</p>
-<h3>3. Languages and channels</h3>
-<p>English only is the simplest case. Arabic and English, right-to-left layouts, Gulf dialect in chat, and several channels such as web chat, WhatsApp and voice each add design and testing work.</p>
+<h3>3. Channels</h3>
+<p>One channel is the simplest case. Several channels, such as web chat, WhatsApp and voice, each add design and testing work.</p>
 <h3>4. Quality and guardrails</h3>
 <p>A serious agent needs tests: a set of real questions with expected answers, checks against wrong or invented answers, and rules for what it must never do. This evaluation work is what separates a demo from a system your customers can rely on.</p>
 <h3>5. Data preparation</h3>
@@ -197,10 +193,10 @@ dict(slug="ai-agent-cost-uae", date="2026-11-11", updated="2026-12-17",
        ("Are AI agent prices in the UAE including VAT?", "Prices are usually quoted excluding the 5 % UAE VAT. Check each offer.")]),
 
 dict(slug="choose-ai-automation-agency-dubai", date="2026-11-11",
-  title="Choosing an AI Agency in Dubai: 10 Questions",
-  meta="Ten questions to ask before you hire an AI automation agency in Dubai: proof of working systems, data protection, integrations, pricing, ownership and support.",
+  title="Choosing an AI Agency in Dubai: 9 Questions",
+  meta="Nine questions to ask before you hire an AI automation agency in Dubai: proof of working systems, data protection, integrations, pricing, ownership and support.",
   h1="How to choose an AI automation agency in Dubai",
-  lede="Many companies in Dubai now call themselves AI agencies. These ten questions help you find out quickly who can put a working system into production.",
+  lede="Many companies in Dubai now call themselves AI agencies. These nine questions help you find out quickly who can put a working system into production.",
   takeaways=["Ask to see working software, not slides: a live demo or a pilot on your own data.",
              "Check how the agency handles data protection, hosting and access to your systems.",
              "Get a fixed price after a pilot, and make sure you own the code and data.",
@@ -225,19 +221,16 @@ dict(slug="choose-ai-automation-agency-dubai", date="2026-11-11",
 <h2>5. What happens when the AI is wrong?</h2>
 <p>Every AI system makes mistakes. Ask how answers are tested, how the system shows its sources, when a human must approve, and how errors are reported and fixed.</p>
 
-<h2>6. Do you work in Arabic?</h2>
-<p>If your customers or employees write in Arabic, test it in the pilot with real messages, including Gulf dialect. Check right-to-left layouts in the interface as well.</p>
+<h2>6. What is the price, and what is included?</h2>
+<p>Ask for a fixed price once the scope is clear, and for a clear list of what is included: integrations, training, documentation and revisions. Check for per-user fees that grow with your team.</p>
 
-<h2>7. What is the price, and what is included?</h2>
-<p>Ask for a fixed price once the scope is clear, and for a clear list of what is included: integrations, languages, training, documentation and revisions. Check for per-user fees that grow with your team.</p>
-
-<h2>8. Who owns the code and the data?</h2>
+<h2>7. Who owns the code and the data?</h2>
 <p>You should own your data and, ideally, the custom code built for you. Ask for documentation and a handover plan so that your own team or another partner could take over.</p>
 
-<h2>9. Who runs it after launch?</h2>
+<h2>8. Who runs it after launch?</h2>
 <p>AI systems need monitoring, model updates and small improvements. Ask about support plans, response times and the monthly cost before you start.</p>
 
-<h2>10. Is the company properly licensed?</h2>
+<h2>9. Is the company properly licensed?</h2>
 <p>Ask for the trade licence and the legal entity that will sign the contract. For larger projects, ask for references you can call.</p>
 
 <h2>A simple way to compare agencies</h2>
@@ -250,14 +243,14 @@ dict(slug="choose-ai-automation-agency-dubai", date="2026-11-11",
 
 dict(slug="whatsapp-ai-chatbot-business-uae", date="2026-11-11",
   title="WhatsApp AI Chatbot for UAE Businesses",
-  meta="How WhatsApp AI chatbots work for UAE businesses: the WhatsApp Business Platform, costs, Arabic support, what the bot can do and how to launch in weeks.",
+  meta="How WhatsApp AI chatbots work for UAE businesses: the WhatsApp Business Platform, costs, what the bot can do and how to launch in weeks.",
   h1="WhatsApp AI chatbots for business in the UAE",
   lede="In the UAE, customers expect to reach a business on WhatsApp. This guide explains how an AI chatbot on WhatsApp works, what it costs and how to launch one properly.",
   takeaways=["Business chatbots run on Meta's WhatsApp Business Platform, not on the normal WhatsApp app.",
              "Replies to customers within 24 hours of their last message are free; certain template messages are charged per message.",
              "A good bot answers from your own information, takes simple actions and hands complex cases to a person.",
-             "Arabic and English in one bot is standard today; test it with real customer messages."],
-  topics=["whatsapp-ai-chatbot", "ai-agents", "arabic-ai-chatbot", "dubai"],
+             "Test the bot with real customer messages before you launch it to everyone."],
+  topics=["whatsapp-ai-chatbot", "ai-agents", "dubai"],
   body="""
 <h2>Why WhatsApp matters in the UAE</h2>
 <p>For many customers in the UAE, WhatsApp is the most natural way to contact a business: to ask about an order, book a viewing, check opening hours or follow up on a complaint. If your team answers these messages by hand, response times suffer in the evening, at weekends and in busy seasons. An AI chatbot can answer routine questions instantly and pass the rest to your team with a summary.</p>
@@ -291,9 +284,6 @@ dict(slug="whatsapp-ai-chatbot-business-uae", date="2026-11-11",
 <li><b>Data protection:</b> customer messages are personal data. Plan where they are stored and who can see them, in line with the UAE data protection law.</li>
 </ul>
 
-<h2>Arabic and English</h2>
-<p>Current language models handle Modern Standard Arabic and Gulf dialects well, and a single chatbot can switch language based on the customer's message. Test it with a sample of real messages from your customers, including voice notes if they are common in your business.</p>
-
 <h2>How to launch in a few weeks</h2>
 <ol>
 <li><b>Pick the top questions.</b> Look at the last few hundred WhatsApp chats and list the questions that come up most.</li>
@@ -305,7 +295,6 @@ dict(slug="whatsapp-ai-chatbot-business-uae", date="2026-11-11",
 """,
   faq=[("Can I use the normal WhatsApp Business app for an AI chatbot?", "No. Automated AI chatbots run on Meta's WhatsApp Business Platform (Cloud API), connected to your own chatbot software."),
        ("Are WhatsApp chatbot replies free?", "Replies to a customer within 24 hours of their last message are free. Certain template messages, such as marketing messages you send first, are charged per message by Meta."),
-       ("Can a WhatsApp chatbot speak Arabic?", "Yes. A modern AI chatbot can answer in Arabic and English and switch language based on the customer's message."),
        ("How long does it take to launch a WhatsApp AI chatbot?", "A pilot usually runs within one to two weeks. Going live depends on Meta's business verification and the systems the bot must connect to.")]),
 
 dict(slug="ai-agent-vs-chatbot", date="2026-11-11",
@@ -317,7 +306,7 @@ dict(slug="ai-agent-vs-chatbot", date="2026-11-11",
              "Agents need access to your systems, permissions and approval rules.",
              "Start with a chatbot if questions are the problem; choose an agent if repetitive tasks are the problem.",
              "Many projects start as a chatbot and add agent actions step by step."],
-  topics=["ai-agents", "whatsapp-ai-chatbot", "arabic-ai-chatbot", "ai-chatbot-development"],
+  topics=["ai-agents", "whatsapp-ai-chatbot", "ai-chatbot-development"],
   body="""
 <h2>The simple definition</h2>
 <p>A <b>chatbot</b> is software that holds a conversation. Modern AI chatbots understand free text and answer from a knowledge source, such as your FAQs or documents.</p>
@@ -419,7 +408,7 @@ dict(slug="ai-invoice-processing-sap", date="2026-11-11", updated="2026-11-20",
   title="AI Invoice Processing with SAP: How It Works",
   meta="How AI invoice processing works with SAP S/4HANA and other ERPs: reading invoices, matching purchase orders, posting, exception handling and typical timelines.",
   h1="AI invoice processing with SAP: how it works",
-  lede="Supplier invoices arrive as PDFs, scans and emails in English and Arabic. AI can read them, match them to purchase orders and post clean invoices to SAP, so your finance team only handles exceptions.",
+  lede="Supplier invoices arrive as PDFs, scans and emails. AI can read them, match them to purchase orders and post clean invoices to SAP, so your finance team only handles exceptions.",
   takeaways=["AI reads invoices in any layout, so you do not need a template per supplier.",
              "The core value is matching: invoice against purchase order, goods receipt and contract price.",
              "Clean invoices are posted to SAP through approved interfaces; exceptions go to a person with the reason.",
@@ -433,7 +422,7 @@ dict(slug="ai-invoice-processing-sap", date="2026-11-11", updated="2026-11-20",
 <h3>1. Capture</h3>
 <p>Invoices arrive in a shared mailbox, a supplier portal or as scans. The system collects them automatically, wherever they come from.</p>
 <h3>2. Read</h3>
-<p>An AI model reads the invoice and extracts supplier, invoice number, dates, line items, quantities, prices, VAT and bank details. Unlike older OCR tools, it does not need a fixed template for each supplier and handles English and Arabic documents.</p>
+<p>An AI model reads the invoice and extracts supplier, invoice number, dates, line items, quantities, prices, VAT and bank details. Unlike older OCR tools, it does not need a fixed template for each supplier.</p>
 <h3>3. Check and match</h3>
 <p>The extracted data is checked against your SAP data: does the supplier exist, does the purchase order match, has the goods receipt been posted, does the price match the contract, and has this invoice been received before? This is where most of the time is saved.</p>
 <h3>4. Post or route</h3>
@@ -469,7 +458,6 @@ dict(slug="ai-invoice-processing-sap", date="2026-11-11", updated="2026-11-20",
 """,
   faq=[("What is three-way matching in SAP?", "The invoice is compared with the purchase order and the goods receipt. If quantity and price agree within your tolerance limits, the invoice can be posted and paid; if not, it is blocked until someone clears the difference."),
        ("Does AI invoice processing work with SAP S/4HANA?", "Yes. AI reads the invoices and posts them to SAP S/4HANA through approved interfaces such as OData services or SAP BTP, without changes to the SAP core."),
-       ("Can AI read Arabic invoices?", "Yes. Current AI models read English and Arabic invoices, including scans, and extract the fields needed for posting."),
        ("Do we need a template for each supplier?", "No. Unlike older OCR tools, AI models understand different invoice layouts without a template per supplier."),
        ("What happens with invoices that do not match?", "They go to the right person with the exact reason, such as a price difference or a missing goods receipt, so they can be resolved quickly.")]),
 dict(slug="uae-e-invoicing-2027", date="2026-11-12",
@@ -595,89 +583,6 @@ dict(slug="zatca-e-invoicing-phase-2", date="2026-11-12",
        ("How will I know if my business is in a wave?", "ZATCA notifies the targeted taxpayers of each wave directly, at least six months before their integration deadline."),
        ("Is a PDF invoice enough for ZATCA Phase 2?", "No. Phase 2 requires structured XML invoices exchanged with the Fatoora platform. A PDF emailed to the customer does not meet the requirement.")]),
 
-dict(slug="arabic-ai-chatbot-guide", date="2026-11-12", updated="2026-11-20",
-  title="Arabic AI Chatbot for Business: What Works",
-  meta="How to build an Arabic AI chatbot that customers trust: Gulf dialect, Arabic and English in one bot, right-to-left design, testing and typical costs in the UAE.",
-  h1="Arabic AI chatbots for business: what works",
-  lede="Many GCC customers write in Arabic, switch to English mid-sentence or send voice notes in Gulf dialect. Here is what it takes to build an AI assistant that handles all of that well.",
-  takeaways=["Current AI models handle Modern Standard Arabic and Gulf dialects well, but quality must be tested with real customer messages.",
-             "One assistant can answer in Arabic or English, following the language the customer uses.",
-             "Right-to-left layouts, Arabic names and numbers need deliberate design and testing.",
-             "Answers should come from your own approved content, with a clear hand-over to a person."],
-  topics=["arabic-ai-chatbot", "whatsapp-ai-chatbot", "ai-agents", "ai-voice-agent"],
-  body="""
-<h2>Why Arabic needs more than a translation</h2>
-<p>An Arabic chatbot is not an English chatbot with translated texts. Customers write in Modern Standard Arabic, in Gulf dialect, in Arabizi (Arabic written with Latin letters and numbers) or in a mix of Arabic and English. They expect the answer in the same style, with correct names, dates and numbers.</p>
-
-<h2>What modern AI models can do</h2>
-<ul>
-<li><b>Understand dialects:</b> large language models understand Gulf, Levantine and Egyptian Arabic well and can answer in a polite, neutral register.</li>
-<li><b>Switch languages:</b> one assistant can detect whether a customer writes in Arabic or English and answer accordingly.</li>
-<li><b>Handle voice notes:</b> speech recognition turns voice messages into text, which is common on WhatsApp in the Gulf.</li>
-<li><b>Read Arabic documents:</b> the assistant can answer from Arabic and English policies, price lists and contracts.</li>
-</ul>
-
-<h2>Where projects go wrong</h2>
-<h3>No real test data</h3>
-<p>Testing with a few textbook questions hides most problems. Collect a few hundred real messages from your customers, including dialect, spelling variants and mixed languages, and test against them before going live.</p>
-<h3>Machine-translated knowledge</h3>
-<p>If your FAQs and policies only exist in English, the assistant translates on the fly. That works for simple questions but can produce awkward or wrong terms for legal, medical or financial content. Have key texts reviewed by a native speaker.</p>
-<h3>Broken right-to-left layout</h3>
-<p>In web chats and apps, Arabic text must run right to left, while numbers, product codes and English words inside a sentence keep their direction. Test on real devices.</p>
-<h3>Names and numbers</h3>
-<p>Arabic names have many Latin spellings, and customers use both Arabic-Indic and Western digits. Searches for customers, orders and phone numbers must handle both.</p>
-
-<h2>What a good Arabic assistant does</h2>
-<ul>
-<li>Answers only from your approved content and says when it does not know.</li>
-<li>Uses a consistent, polite tone in Arabic and English.</li>
-<li>Checks orders, bookings or tickets in your systems when needed.</li>
-<li>Hands complex or sensitive cases to a person, with a summary in both languages if your team prefers English.</li>
-<li>Tells users that they are talking to an AI assistant.</li>
-</ul>
-
-<h2>Which AI models work for Arabic</h2>
-<p>There are two groups. General-purpose models from Anthropic, OpenAI and Google are trained on many languages and handle Arabic well, including dialects. Arabic-focused models are built in the region: Jais from Abu Dhabi, ALLaM from Saudi Arabia, Falcon Arabic from the Technology Innovation Institute in Abu Dhabi and Fanar from Qatar.</p>
-<p>No model wins every task. One may be better at Gulf dialect, another at following instructions or reading long documents, and prices differ. The reliable way to choose is to run the same set of your real customer messages through several models and compare the answers side by side.</p>
-
-<h2>How to test an Arabic chatbot before launch</h2>
-<ol>
-<li><b>Collect real messages.</b> A few hundred from WhatsApp, email and your call notes, with dialect, typos, Arabizi and mixed Arabic and English.</li>
-<li><b>Write down the right answer</b> for each, or at least what a good answer must contain.</li>
-<li><b>Let a native speaker score</b> the chatbot's answers for correctness, tone and language. Automatic scores miss awkward wording.</li>
-<li><b>Test the edges:</b> questions the chatbot must refuse, angry customers, requests for a person, names and numbers in both scripts.</li>
-<li><b>Repeat the test</b> after every change to the content, the instructions or the model.</li>
-</ol>
-
-<h2>Arabic on the phone and in voice notes</h2>
-<p>Speech is harder than text. Recognition quality depends on the dialect, the line quality and background noise, and brand or product names are often misheard. For voice notes on WhatsApp the chatbot can ask a short confirmation question when it is unsure. For phone lines, an <a href="../solutions/ai-voice-agent.html">AI voice agent</a> should always be able to transfer the call to a person.</p>
-
-<h2>Where the conversations are processed</h2>
-<p>Customer messages contain personal data. Decide early where the model runs and where conversations are stored: in a cloud region in the UAE or another GCC country, or in your own environment. The rules differ by country; our overview of <a href="ai-data-protection-gcc.html">AI and data protection in the GCC</a> explains them.</p>
-
-<h2>Arabic chatbot checklist</h2>
-<ul>
-<li>Real customer messages collected for testing, including dialect and Arabizi</li>
-<li>Key content available in reviewed Arabic, not only machine translated</li>
-<li>Right-to-left layout tested on real phones</li>
-<li>Search by name, phone and order number works in both scripts</li>
-<li>Clear hand-over to a person, with opening hours</li>
-<li>Hosting and data storage decided and documented</li>
-</ul>
-
-<h2>Channels</h2>
-<p>Most GCC businesses start with <a href="whatsapp-ai-chatbot-business-uae.html">WhatsApp</a> and a web chat, then add voice or internal assistants for staff. The same knowledge and rules can serve every channel.</p>
-
-<h2>Costs</h2>
-<p>A focused assistant that answers from your own content typically starts around AED 13,900 for the build, excluding VAT, plus monthly running costs. Arabic and English, several channels and system integrations add to the scope. See our <a href="ai-agent-cost-uae.html">AI agent cost guide</a> and <a href="../pricing.html">pricing</a>.</p>
-<p>Want to see it with your own questions? <a href="../contact.html">Request a free pilot</a> or read more about our <a href="../solutions/arabic-ai-chatbot.html">Arabic AI assistants</a>.</p>
-""",
-  faq=[("Which AI model is best for an Arabic chatbot?", "There is no single best model. General-purpose models from Anthropic, OpenAI and Google and Arabic-focused models such as Jais, ALLaM, Falcon Arabic and Fanar each have strengths. Test them on your own customer messages and choose by the results."),
-       ("Can an AI chatbot understand Gulf Arabic dialect?", "Yes. Current AI models understand Gulf dialect and other Arabic varieties well. Quality should still be tested with a sample of real messages from your customers."),
-       ("Can one chatbot answer in Arabic and English?", "Yes. The assistant detects the customer's language and answers in Arabic or English, and can switch within the same conversation."),
-       ("Can the chatbot understand WhatsApp voice notes in Arabic?", "Yes. Voice notes are converted to text with speech recognition and then answered like written messages."),
-       ("Do we need our content in Arabic?", "It helps. The assistant can translate on the fly, but key texts such as policies and prices should ideally exist in Arabic and be reviewed by a native speaker.")]),
-
 dict(slug="ai-real-estate-dubai", date="2026-11-12",
   title="AI in Real Estate in Dubai: 7 Use Cases",
   meta="Seven practical ways brokers, developers and property managers in Dubai use AI: lead response on WhatsApp, viewings, documents, tenant requests and reporting.",
@@ -690,16 +595,16 @@ dict(slug="ai-real-estate-dubai", date="2026-11-12",
   topics=["real-estate", "whatsapp-ai-chatbot", "dubai", "ai-agents", "workflow-automation"],
   body="""
 <h2>Why AI fits real estate</h2>
-<p>Real estate work is full of repeated questions, documents and follow-ups. Leads come in from portals, social media and WhatsApp at all hours. Every listing needs descriptions in English and often Arabic. Every tenancy brings contracts, renewals and maintenance requests. AI is good at exactly this kind of work, as long as a person stays in charge of the decisions.</p>
+<p>Real estate work is full of repeated questions, documents and follow-ups. Leads come in from portals, social media and WhatsApp at all hours. Every listing needs a good description. Every tenancy brings contracts, renewals and maintenance requests. AI is good at exactly this kind of work, as long as a person stays in charge of the decisions.</p>
 
 <h2>1. Instant lead response on WhatsApp</h2>
-<p>An AI assistant answers new enquiries from portals and WhatsApp within seconds, in English or Arabic. It asks the questions your agents would ask, such as budget, area, bedrooms, move-in date and whether the client wants to buy or rent, and sends a summary to the right agent.</p>
+<p>An AI assistant answers new enquiries from portals and WhatsApp within seconds. It asks the questions your agents would ask, such as budget, area, bedrooms, move-in date and whether the client wants to buy or rent, and sends a summary to the right agent.</p>
 
 <h2>2. Viewing scheduling</h2>
 <p>The assistant offers available viewing slots, books them in the agent's calendar, sends reminders and handles rescheduling. Agents spend their time at viewings, not coordinating them.</p>
 
 <h2>3. Listing content</h2>
-<p>From property data and photos, AI drafts listing titles and descriptions in English and Arabic, in your brand voice. Agents review and publish. That saves time and keeps quality consistent across hundreds of listings.</p>
+<p>From property data and photos, AI drafts listing titles and descriptions in your brand voice. Agents review and publish. That saves time and keeps quality consistent across hundreds of listings.</p>
 
 <h2>4. Document checks</h2>
 <p>AI reads passports, title deeds, tenancy contracts and payment receipts, extracts the key data and flags missing or inconsistent information before a file goes to the next step. The final check stays with your team.</p>
@@ -723,7 +628,6 @@ dict(slug="ai-real-estate-dubai", date="2026-11-12",
 <p>Try our <a href="../use-cases/real-estate.html">real estate demo</a>, see how we work with <a href="../industries/real-estate.html">real estate and facilities companies</a>, or <a href="../contact.html">request a free pilot</a>.</p>
 """,
   faq=[("How can real estate agents in Dubai use AI?", "Most start with an AI assistant that answers and qualifies leads on WhatsApp, books viewings and sends summaries to agents. Listing descriptions, document checks and reporting follow."),
-       ("Can an AI assistant answer property enquiries in Arabic?", "Yes. The assistant answers in Arabic or English, depending on the language the client uses."),
        ("Does AI replace real estate agents?", "No. AI takes over repetitive work such as first replies, scheduling and paperwork, so agents can spend more time with clients and closing deals."),
        ("Can AI connect to our CRM?", "Yes. Leads, viewings and notes can be written to your CRM so your team keeps one complete record.")]),
 ]

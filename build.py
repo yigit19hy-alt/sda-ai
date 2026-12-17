@@ -129,7 +129,7 @@ SERVICES = [
     facts=[("Typical MVP", "6–12 weeks"), ("Frontend", "React, Next.js, TypeScript"), ("Backend", "Node.js, Python, PostgreSQL"), ("Hosting", "AWS, Azure, GCP")],
     intro=["Off-the-shelf software rarely fits how your business actually works. Custom software can match your process exactly, connect to your existing systems and include AI features where they add real value.",
            "We take a product from first concept through design, development and launch, with automated tests, CI/CD and documentation so your team or ours can keep improving it.",
-           "From our office in Dubai we build for the way companies in the UAE work: English and Arabic side by side, prices and invoices in AED with VAT, hosting in UAE cloud regions when your data has to stay in the country, and a fixed price after a free pilot."],
+           "From our office in Dubai we build for the way companies in the UAE work: prices and invoices in AED with VAT, hosting in UAE cloud regions when your data has to stay in the country, and a fixed price after a free pilot."],
     deliver=[("Product discovery", "User interviews, scope and a clickable prototype before development starts."),
              ("UX/UI design", "Clean, accessible interfaces that follow WCAG and your brand."),
              ("Full-stack development", "TypeScript frontends, robust APIs and well-modelled databases."),
@@ -145,7 +145,7 @@ SERVICES = [
          ("Who owns the code?", "You do. All source code, designs and documentation are transferred to you."),
          ("Can you take over an existing application?", "Yes. We start with a code and architecture review, then stabilise and extend the application."),
          ("Do you provide support after launch?", "Yes. We offer maintenance and further development packages with agreed response times."),
-         ("Do you build software in Arabic and host it in the UAE?", "Yes. We deliver interfaces in English and Arabic, including right-to-left layouts, and host in UAE cloud regions or in your own environment.")],
+         ("Do you host the software in the UAE?", "Yes. We host in UAE cloud regions or in your own environment, depending on where your data has to stay.")],
     usecase="vendor-management"),
   dict(slug="mobile-apps", icon="mobile", name="Mobile & field apps",
     title="Mobile App & Field Service App Development",
@@ -506,9 +506,9 @@ ORG_LD = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id
           "address": {"@type": "PostalAddress", "streetAddress": "Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba",
                       "addressLocality": "Dubai", "addressRegion": "Dubai", "addressCountry": "AE"},
           "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}],
-          "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "areaServed": ["AE", "SA", "QA", "KW", "BH", "OM"], "availableLanguage": ["English", "Arabic"]}],
+          "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "areaServed": ["AE", "SA", "QA", "KW", "BH", "OM"], "availableLanguage": ["English"]}],
           "areaServed": [{"@type": "Country", "name": c} for c in GCC],
-          "knowsLanguage": ["en", "ar"], "priceRange": "AED 10,900+",
+          "knowsLanguage": ["en"], "priceRange": "AED 10,900+",
           "knowsAbout": ["Software development", "AI development", "Custom software development", "Web application development", "Mobile app development", "AI agents", "Workflow automation", "Data management", "SAP integration"]}
 if PHONE or WHATSAPP:
     # no landline yet: the WhatsApp business number doubles as the phone number in the structured data (same number as in directory listings)
@@ -694,7 +694,7 @@ def home():
 </div></section>
 
 <section class="block" id="development" style="padding-top:20px"><div class="wrap">
-  <div class="sec-head left" style="margin-bottom:28px"><h2>Software and AI development in Dubai, for the UAE and GCC</h2><p>One team for the whole build: custom software, web applications, mobile apps and the AI inside them. Built in Dubai, in English and Arabic, with a free pilot and a fixed price in AED.</p></div>
+  <div class="sec-head left" style="margin-bottom:28px"><h2>Software and AI development in Dubai, for the UAE and GCC</h2><p>One team for the whole build: custom software, web applications, mobile apps and the AI inside them. Built in Dubai, with a free pilot and a fixed price in AED.</p></div>
   <div class="related">{"".join(f'<a class="glass" href="solutions/{x["slug"]}.html"><b>{e(x["h1"])}</b><span>{e(x["meta"])}</span></a>' for x in LP_BY_KIND["solutions"] if x["slug"] in DEV_PAGES)}</div>
   <p class="note" style="margin-top:22px">Want numbers first? Read <a class="link" href="insights/software-development-cost-uae.html">what software development costs in Dubai and the UAE</a> or see our <a class="link" href="pricing.html">prices in AED</a>.</p>
 </div></section>
@@ -830,7 +830,6 @@ def uc_page(u):
         ("Can we get a solution like this for our company?", f"Yes. The {lc(u['name'])} demo shows the idea with fictional data. We build your version around your own processes, data and systems, combining {svc_names}."),
         ("How long does it take to build a solution like this?", "We start with a free pilot on your own examples, usually within one to two weeks. A production version typically follows within a few weeks, depending on integrations."),
         ("Does it connect to our existing systems?", "Yes. We connect to ERP systems such as SAP, CRMs, email, calendars and spreadsheets through secure, approved interfaces."),
-        ("Does it work in Arabic and English?", "Yes. Screens, documents and AI answers can be built in English and Arabic, including right-to-left layouts."),
     ]
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in uc_faq)
     body = page_hero(r, items, e(u["h1"]).rstrip("."), e(u["lede"]), how) + f"""
@@ -882,7 +881,6 @@ PRICE_FAQ = [
   ("Why do you show starting prices?", "Every solution is built for your company. The final price depends on scope, such as integrations, user roles and languages. After the pilot you get a binding fixed price."),
   ("Do you charge per user?", "No. Project prices are one-time and operations plans are per company. Your whole team can use the software at no extra cost. Only AI model usage depends on volume and is billed at cost."),
   ("Are prices including VAT?", "No. All prices are in AED and exclude 5 % UAE VAT."),
-  ("Do you offer Arabic?", "Yes. Interfaces and AI assistants can be built in English and Arabic, including right-to-left layouts."),
 ]
 PILOT_STEPS = """<div class="steps s4">
   <div class="step glass"><div class="step-dot">1</div><h3>Discovery call</h3><div class="dur">Free · 30 minutes</div><p>We find the task that costs your team the most time and what a solution would bring.</p></div>
@@ -923,7 +921,7 @@ def pricing():
     extra = f'<div class="cta-row"><a class="btn btn-primary" href="{r}contact.html">Request a free pilot <span class="arr">→</span></a><a class="btn btn-glass" href="#prices">See prices</a></div>'
     hero = page_hero(r, items, "Free pilot. Unlimited revisions.", "No off-the-shelf software: we build solutions for your company. Your pilot project is <b>free of charge</b>, we revise it <b>until you are happy</b>, and you only pay once you say yes.", extra, side)
     rules = "".join(f"<li>{CHECK}<span>{e(x)}</span></li>" for x in PILOT_RULES)
-    rev = "".join(f"<li>{CHECK}<span>{e(x)}</span></li>" for x in ["Designs and screens", "Features and workflows", "Texts in English and Arabic", "Every round included until you approve"])
+    rev = "".join(f"<li>{CHECK}<span>{e(x)}</span></li>" for x in ["Designs and screens", "Features and workflows", "Texts and wording", "Every round included until you approve"])
     promise = f"""<section class="block" style="padding-top:20px"><div class="wrap">
   <div class="promise">
     <div class="promise-card glass-strong">
@@ -1078,14 +1076,13 @@ def lp_hub(kind):
 ABOUT_FAQ = [
   ("Where is SDA AI Services based?", "Our office is at Meydan Grandstand, 6th floor, Meydan Road, Nad Al Sheba, Dubai, United Arab Emirates. We work with companies across the UAE and the GCC."),
   ("What does SDA stand for?", "SDA stands for Software, Development, Applications & AI Services. The legal entity is SDA SERVICES L.L.C-FZ."),
-  ("Which languages do you work in?", "English and Arabic, including right-to-left interfaces and Arabic AI assistants."),
   ("How do projects start?", "With a free 30-minute discovery call and a free pilot for one use case. You only pay once you decide to go ahead."),
 ]
 
 def about():
     r = ""
     items = [("Home", "index.html"), ("About us", None)]
-    side = """<dl class="facts glass-strong"><div><dt>Company</dt><dd>SDA SERVICES L.L.C-FZ</dd></div><div><dt>Office</dt><dd>Meydan, Dubai, UAE</dd></div><div><dt>Experience</dt><dd>10+ years in enterprise software</dd></div><div><dt>Projects</dt><dd>25+ delivered</dd></div><div><dt>Languages</dt><dd>English and Arabic</dd></div></dl>"""
+    side = """<dl class="facts glass-strong"><div><dt>Company</dt><dd>SDA SERVICES L.L.C-FZ</dd></div><div><dt>Office</dt><dd>Meydan, Dubai, UAE</dd></div><div><dt>Experience</dt><dd>10+ years in enterprise software</dd></div><div><dt>Projects</dt><dd>25+ delivered</dd></div><div><dt>Working language</dt><dd>English</dd></div></dl>"""
     extra = f'<div class="cta-row">{book_btn(r)}<a class="btn btn-glass" href="{r}use-cases/index.html">Try the live demos</a></div>'
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in ABOUT_FAQ)
     body = page_hero(r, items, "About SDA AI Services", "We are a Dubai-based AI agency. We design, build and run AI agents, automation and custom software for companies in the UAE and GCC that want systems in production, not slide decks.", extra, side) + f"""
@@ -1126,7 +1123,7 @@ def about():
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ABOUT_FAQ]}]
     return page(r, "about.html", "About SDA AI Services | AI Agency in Dubai, UAE",
-                "SDA AI Services is a Dubai-based AI agency (SDA SERVICES L.L.C-FZ) with 10+ years of enterprise software experience. Free pilot, fixed prices, English and Arabic.",
+                "SDA AI Services is a Dubai-based AI agency (SDA SERVICES L.L.C-FZ) with 10+ years of enterprise software experience. Free pilot and fixed prices in AED.",
                 "about", body, ld)
 
 def _fmt_date(d):
@@ -1189,7 +1186,6 @@ def post_page(x):
 CONTACT_FAQ = [
   ("What happens after I send the form?", "We reply within one business day with first ideas, a few questions and a proposal for a free 30-minute discovery call."),
   ("What should I write in the project details?", "A few lines are enough: which process or task you want to improve, which systems are involved (for example SAP, a CRM or Excel) and what success would look like."),
-  ("Which languages do you work in?", "English and Arabic. Interfaces, documents and AI assistants can be built in both, including right-to-left layouts."),
   ("Do you work with companies outside the UAE?", "Yes. We are based in Dubai and work with companies across the GCC: Saudi Arabia, Qatar, Kuwait, Bahrain and Oman, mostly remotely with on-site workshops when needed."),
   ("Is the first project really free?", "Yes. We build a pilot for one use case at no cost and with no obligation. You only pay if you decide to go ahead with the full solution."),
 ]
@@ -1361,7 +1357,7 @@ def main():
     sec = lambda items: "".join(f"- [{n}]({u}): {d}\n" for n, u, d in items)
     llms = (f"# {BRAND}\n\n> Software and AI development company in Dubai (SDA SERVICES L.L.C-FZ, Meydan, Dubai, UAE). SDA stands for Software, Development, Applications & AI Services. "
             "We build AI agents, workflow automation, custom software and mobile apps, data management and SAP integration for companies in the UAE and GCC. "
-            "Every project starts with a free pilot; prices are fixed, in AED, with no per-user fees. Languages: English and Arabic.\n\n"
+            "Every project starts with a free pilot; prices are fixed, in AED, with no per-user fees. Working language: English.\n\n"
             f"Contact: {EMAIL}{(' · WhatsApp ' + WHATSAPP_DISPLAY) if WHATSAPP else ''} · {abs_url('contact.html')}\n"
             + (f"Company: SDA SERVICES L.L.C-FZ, trade licence no. {LICENSE_NO}, formation no. {FORMATION_NO}\n" if LICENSE_NO else "") + "\n"
             "## Services\n" + sec([(x["name"], abs_url(f"services/{x['slug']}.html"), SEO[x["slug"]][1]) for x in SERVICES]) +
