@@ -4,12 +4,12 @@ ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 
 USE_CASE = dict(slug="freight-forwarding", name="Freight forwarding & customs", label="Logistics",
     title="Freight Forwarding & Customs Clearance Software Demo for UAE Forwarders",
-    meta="Try an interactive freight forwarding and customs clearance app for UAE logistics companies: AI document intake, shipment board, customs declarations with duty estimates, Arabic and English customer updates, last-mile delivery and a customer portal.",
+    meta="Try an interactive freight forwarding and customs clearance app for UAE logistics companies: AI document intake, shipment board, customs declarations with duty estimates, customer updates, last-mile delivery and a customer portal.",
     h1="From shipping documents to delivered cargo, in one place.",
-    lede="Built for forwarders working with Jebel Ali, Khalifa Port and the free zones: AI reads invoices, packing lists and bills of lading, flags differences, drafts the customs declaration and keeps importers updated in English and Arabic.",
-    card="AI document intake, shipment board, customs clearance, bilingual customer updates and last-mile delivery.",
+    lede="Built for forwarders working with Jebel Ali, Khalifa Port and the free zones: AI reads invoices, packing lists and bills of lading, flags differences, drafts the customs declaration and keeps importers updated.",
+    card="AI document intake, shipment board, customs clearance, customer updates and last-mile delivery.",
     how=[("Import the documents", "Drop the commercial invoice, packing list, B/L and certificate of origin. AI extracts shipper, consignee, HS codes, weights and containers into a new shipment and flags mismatches for a person to confirm."),
          ("Clear customs", "Operations drafts the declaration with a duty estimate, the customs broker reviews and submits it, and answers customs queries with the right documents attached."),
-         ("Update and deliver", "Send the importer a status update in English and Arabic, assign a truck from port to warehouse and capture proof of delivery. Importers follow everything in their own portal.")],
+         ("Update and deliver", "Send the importer a status update, assign a truck from port to warehouse and capture proof of delivery. Importers follow everything in their own portal.")],
     services=["ai-agents", "workflow-automation", "custom-software"],
     cta="Want this for your forwarding team?")
