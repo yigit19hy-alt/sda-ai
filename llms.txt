@@ -52,6 +52,7 @@ Company: SDA SERVICES L.L.C-FZ, trade licence no. 2204440.01, formation no. 2204
 - [Management dashboard](https://sda-services.ai/use-cases/dashboard): Interactive KPI dashboard demo with drilldowns, AI-written summaries and report export. See what a custom management dashboard can do.
 - [Vendor management](https://sda-services.ai/use-cases/vendor-management): Try a vendor management demo: RFQs, AI quote comparison, 8D complaints, approvals and supplier documents in one place.
 - [Facility management](https://sda-services.ai/use-cases/facility-management): Try a facility management demo: maintenance tickets, technician app, sensor alerts and documents in one system for property teams.
+- [Contractor billing](https://sda-services.ai/use-cases/project-billing): Try an interactive contractor billing demo: freelancers submit a monthly statement with hours, travel expenses and PDF timesheets, choose payment terms with early-payment discount, and the billing team approves it for payment.
 
 ## Insights
 - [How much does software development cost in Dubai and the UAE?](https://sda-services.ai/insights/software-development-cost-uae): What custom software costs in Dubai and the UAE in 2026: starting prices in AED, what drives the budget, running costs after launch and how to avoid surprises.

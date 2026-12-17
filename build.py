@@ -228,7 +228,7 @@ SERVICES = [
 # The order here is the order on the site.
 import importlib.util as _ilu
 DEMO_DIR = ROOT / "src" / "demos"
-DEMO_ORDER = ["workflow-management", "field-service", "hr-tool", "real-estate", "freight-forwarding", "construction", "dashboard", "vendor-management", "facility-management"]
+DEMO_ORDER = ["workflow-management", "field-service", "hr-tool", "real-estate", "freight-forwarding", "construction", "dashboard", "vendor-management", "facility-management", "project-billing"]
 DEMO_ORDER = [s for s in DEMO_ORDER if (ROOT / "src" / "demos" / s / "demo.js").exists()]  # skip demos still in progress
 def _load(slug, name):
     spec = _ilu.spec_from_file_location(f"demo_{slug.replace('-', '_')}_{name}", DEMO_DIR / slug / f"{name}.py")
