@@ -1136,16 +1136,16 @@ def _read_min(post):
 def insights_hub():
     r = "../"
     cards = "".join(f'<a class="glass" href="{r}insights/{x["slug"]}.html"><small>{_fmt_date(x["date"])} · {_read_min(x)} min read</small><b>{e(x["h1"])}</b><span>{e(x["lede"])}</span></a>' for x in POSTS)
-    body = page_hero(r, [("Home", "index.html"), ("Insights", None)], "Insights on AI for UAE and GCC companies",
-                     "Practical guides on AI agents, automation, costs and data protection, written for decision makers in the UAE and GCC. No hype, just what you need to plan a project.") + f"""
+    body = page_hero(r, [("Home", "index.html"), ("Insights", None)], "Insights on software and AI for UAE and GCC companies",
+                     "Practical guides on software development, mobile apps, AI agents, automation, costs and data protection, written for decision makers in the UAE and GCC. No hype, just what you need to plan a project.") + f"""
 <section class="block" style="padding-top:20px"><div class="wrap"><div class="posts">{cards}</div></div></section>
 {cta_band(r, "Have a question we have not answered?", "Tell us about your process. We reply within one business day with first ideas and a proposed next step.")}"""
     ld = [crumb_ld([("Home", ""), ("Insights", "insights/")]),
           {"@context": "https://schema.org", "@type": "Blog", "@id": SITE_URL + "/insights/#blog", "name": f"{BRAND} Insights", "url": abs_url("insights/"),
            "inLanguage": "en", "publisher": {"@id": ORG_ID},
            "blogPost": [{"@type": "BlogPosting", "headline": x["h1"], "url": abs_url(f"insights/{x['slug']}.html"), "datePublished": x["date"]} for x in POSTS]}]
-    return page(r, "insights/", "AI Insights for UAE & GCC Companies | SDA AI Services",
-                "Guides on AI agents, WhatsApp chatbots, invoice automation, AI costs in AED and data protection in the UAE and GCC, from a Dubai AI agency.",
+    return page(r, "insights/", "Software & AI Insights for UAE & GCC Companies | SDA AI Services",
+                "Guides on software and app development costs, AI agents, WhatsApp chatbots, e-invoicing and data protection in the UAE and GCC, from a Dubai software and AI company.",
                 "insights", body, ld)
 
 def post_page(x):
