@@ -1,0 +1,127 @@
+/* Contractor Billing demo (Contractor Desk) – every selector is scoped to #demo-billing */
+/* no backdrop-filter on this shell: it would make the fixed toolkit modal and toast position relative to the (tall) shell instead of the viewport */
+#demo-billing.demo-shell{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.92)}
+#demo-billing .app-body{margin-top:14px;border-top:1px solid var(--line);min-height:600px}
+#demo-billing .app-nav button:focus-visible{outline:2px solid var(--teal-2);outline-offset:-2px}
+/* the pricing page's .badge rule is absolutely positioned; keep this one in the top bar's flow */
+#demo-billing .demo-top .badge{position:static;margin-left:0}
+#demo-billing .cb-boot{color:var(--dim);font-size:14px}
+#demo-billing .cb-live{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+#demo-billing .btn svg{width:15px;height:15px}
+#demo-billing .btn-sm{min-height:44px}
+#demo-billing .cb-h:focus{outline:none}
+#demo-billing .cb-intro{margin:4px 0 0;max-width:68ch}
+#demo-billing h4{font-size:13px;font-weight:600;color:var(--dim);margin:0 0 8px;letter-spacing:0}
+
+/* stepper */
+#demo-billing .cb-steps{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#demo-billing .cb-steps button{width:100%;display:flex;align-items:center;gap:9px;min-height:44px;padding:8px 10px;border-radius:14px;border:1px solid var(--line);background:#fff;font:500 13.5px var(--f-body);color:var(--dim);text-align:left;min-width:0}
+#demo-billing .cb-steps button i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:500 12px var(--f-mono);font-style:normal;background:rgba(14,27,34,.07);color:var(--ink)}
+#demo-billing .cb-steps button i svg{width:13px;height:13px}
+#demo-billing .cb-steps button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#demo-billing .cb-steps li.done button{cursor:pointer;color:var(--ok);background:var(--ok-soft);border-color:transparent}
+#demo-billing .cb-steps li.done button i{background:var(--ok);color:#fff}
+#demo-billing .cb-steps li.done button:hover{border-color:var(--ok)}
+#demo-billing .cb-steps li.now button{color:#fff;background:var(--ink);border-color:var(--ink)}
+#demo-billing .cb-steps li.now button i{background:var(--teal-2);color:#fff}
+#demo-billing .cb-steps button:focus-visible{outline:2px solid var(--teal-2);outline-offset:2px}
+
+/* fields and options */
+#demo-billing .cb-field{display:block;font-size:14px;font-weight:500}
+#demo-billing .cb-field select,#demo-billing .cb-field textarea{margin-top:6px}
+#demo-billing .cb-rates{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#demo-billing .cb-rates span{font-size:13.5px;color:var(--dim);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
+#demo-billing .cb-rates b{color:var(--ink);font-variant-numeric:tabular-nums}
+#demo-billing .cb-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#demo-billing .cb-opts{border:0;margin:0;padding:0;min-width:0;display:grid;gap:8px;align-content:start}
+#demo-billing .cb-opts legend{font-size:13px;font-weight:600;color:var(--dim);margin-bottom:8px;padding:0}
+#demo-billing .cb-opt{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border:1px solid var(--line-2);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .2s, box-shadow .2s}
+#demo-billing .cb-opt:hover{border-color:rgba(14,27,34,.28)}
+#demo-billing .cb-opt:has(input:checked){border-color:var(--teal-2);background:var(--teal-soft);box-shadow:0 0 0 3px color-mix(in srgb,var(--teal-glow) 30%,transparent)}
+#demo-billing .cb-opt input{flex:none;width:18px;height:18px;min-height:0;padding:0;accent-color:var(--teal)}
+#demo-billing .cb-opt b{display:block;font-size:14.5px;font-weight:500}
+#demo-billing .cb-opt small{display:block;font-size:12.5px;color:var(--dim)}
+#demo-billing .cb-empty{padding:22px 18px;border:1px dashed var(--line-2);border-radius:18px;background:rgba(255,255,255,.6);color:var(--dim);font-size:14px}
+#demo-billing .cb-empty b{color:var(--ink)}
+
+/* tables */
+#demo-billing table.cb-t{min-width:560px}
+#demo-billing .cb-r{text-align:right}
+#demo-billing table.cb-t td{vertical-align:middle;white-space:nowrap}
+#demo-billing table.cb-t td.cb-w{white-space:normal}
+#demo-billing table.cb-static tbody tr{cursor:default}
+#demo-billing table.cb-static tbody tr:hover{background:none}
+#demo-billing .cb-qty{display:block;width:104px;min-height:42px;margin-left:auto;padding:8px 12px;text-align:right;font-size:15px}
+#demo-billing .cb-link{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font:500 13px var(--f-mono);color:var(--ink);cursor:pointer}
+#demo-billing .cb-link:hover,#demo-billing tbody tr:hover .cb-link{color:var(--teal)}
+#demo-billing .cb-p-nil{background:rgba(14,27,34,.06);color:var(--dim)}
+#demo-billing .sda-modal table.cb-t{min-width:0}
+
+/* upload + totals */
+#demo-billing .cb-split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(240px,1fr);gap:18px;align-items:start;margin-top:20px}
+#demo-billing .drop-zone{position:relative}
+#demo-billing .cb-drop-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:8px}
+#demo-billing .cb-drop-foot .note{font-size:13px}
+#demo-billing .cb-files{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+#demo-billing .cb-files li{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 8px 6px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:13.5px}
+#demo-billing .cb-files li > svg{flex:none;width:18px;height:18px;color:var(--teal)}
+#demo-billing .cb-fn{flex:1;min-width:0;overflow-wrap:anywhere}
+#demo-billing .cb-files small{color:var(--dim);font-size:12px;white-space:nowrap}
+#demo-billing .cb-x{flex:none;width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:10px;background:none;color:var(--dim);cursor:pointer}
+#demo-billing .cb-x svg{width:15px;height:15px}
+#demo-billing .cb-x:hover{background:var(--bad-soft);color:var(--bad)}
+#demo-billing .cb-totals{display:grid;gap:7px;padding:14px 16px;border:1px solid var(--line);border-radius:18px;background:var(--bg);font-size:14px}
+#demo-billing .cb-totals > div{display:flex;justify-content:space-between;gap:14px}
+#demo-billing .cb-totals > div span:first-child{color:var(--dim)}
+#demo-billing .cb-totals > div span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+#demo-billing .cb-totals .cb-sum{margin-top:4px;padding-top:10px;border-top:1px solid var(--line-2);font-size:16px;font-weight:600}
+#demo-billing .cb-totals .cb-sum span:first-child{color:var(--ink)}
+#demo-billing .cb-totals .cb-sum span:last-child{color:var(--teal)}
+#demo-billing .cb-totals.cb-plain{padding:0;border:0;background:none}
+#demo-billing .cb-amount > span{display:flex;max-width:280px;margin-top:6px}
+#demo-billing .cb-amount input{border-radius:14px 0 0 14px;text-align:right}
+#demo-billing .cb-amount i{display:grid;place-items:center;padding:0 14px;border:1px solid var(--line-2);border-left:0;border-radius:0 14px 14px 0;background:var(--bg);font:500 13px var(--f-mono);font-style:normal;color:var(--dim)}
+
+/* actions, summary, confirmation */
+#demo-billing .cb-err{margin:14px 0 0;padding:10px 14px;border-radius:14px;background:var(--bad-soft)}
+#demo-billing .cb-acts{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
+#demo-billing .cb-acts > div{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+#demo-billing .cb-sec{padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:#fff}
+#demo-billing .cb-sec + .cb-sec{margin-top:12px}
+#demo-billing .cb-sec p{margin:0;font-size:14.5px}
+#demo-billing .cb-sec-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+#demo-billing .cb-sec-h h4{margin:0}
+#demo-billing .cb-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#demo-billing .cb-kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:0;font-size:14px}
+#demo-billing .cb-kv dt{color:var(--dim)}
+#demo-billing .cb-kv dd{margin:0;text-align:right;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#demo-billing .cb-ok{display:grid;gap:10px;justify-items:start;padding:8px 2px}
+#demo-billing .cb-ok p{margin:0}
+#demo-billing .cb-ok h3{font-size:21px}
+#demo-billing .cb-tick{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--ok-soft);color:var(--ok)}
+#demo-billing .cb-tick svg{width:22px;height:22px}
+#demo-billing .cb-refline{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:14px}
+#demo-billing .cb-refline .v-id{padding:5px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px}
+
+/* statement details (modal) */
+#demo-billing .cb-detail{display:grid;gap:14px}
+#demo-billing .cb-detail h4{margin:0 0 -6px}
+#demo-billing .cb-detail .btn-row{margin-top:2px}
+#demo-billing .cb-dh{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#demo-billing .cb-dh .note{margin:0}
+#demo-billing .cb-callout{display:grid;gap:4px;padding:12px 14px;border-radius:14px;font-size:14px;background:var(--warn-soft);border:1px solid color-mix(in srgb,var(--warn) 20%,transparent)}
+#demo-billing .cb-callout b{color:var(--warn)}
+#demo-billing .cb-return .err{margin:6px 0 0}
+
+@media (max-width:980px){
+  #demo-billing .cb-split{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  #demo-billing .app-body{min-height:0}
+  #demo-billing .cb-cols,#demo-billing .cb-two{grid-template-columns:minmax(0,1fr)}
+  #demo-billing .cb-steps{display:flex}
+  #demo-billing .cb-steps li{flex:none}
+  #demo-billing .cb-steps li.now{flex:1;min-width:0}
+  #demo-billing .cb-steps li:not(.now) span{display:none}
+  #demo-billing .cb-acts > div{margin-left:0}
+}
