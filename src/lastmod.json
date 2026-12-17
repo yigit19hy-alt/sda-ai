@@ -1,266 +1,258 @@
 {
  "404.html": {
-  "date": "2026-12-02",
-  "hash": "f169c4bdcf0d"
+  "date": "2026-12-17",
+  "hash": "6cfb224590f7"
  },
  "about.html": {
-  "date": "2026-12-02",
-  "hash": "c691dd6b1b8b"
+  "date": "2026-12-17",
+  "hash": "994ba718e9cd"
  },
  "contact.html": {
-  "date": "2026-12-02",
-  "hash": "a84645bf88d6"
+  "date": "2026-12-17",
+  "hash": "fd8c80bd983c"
  },
  "index.html": {
   "date": "2026-12-17",
-  "hash": "e7258992c523"
+  "hash": "c007c992d32c"
  },
  "industries/construction.html": {
   "date": "2026-12-17",
-  "hash": "6bf36ffe4ef4"
+  "hash": "1bf17a6b0199"
  },
  "industries/energy.html": {
   "date": "2026-12-17",
-  "hash": "361da6c98ee8"
+  "hash": "a4c727c18c83"
  },
  "industries/index.html": {
   "date": "2026-12-17",
-  "hash": "9ba231343103"
+  "hash": "4bee52b7be57"
  },
  "industries/logistics.html": {
   "date": "2026-12-17",
-  "hash": "3cd3c94e39de"
+  "hash": "6ccbfe48c7ac"
  },
  "industries/manufacturing.html": {
   "date": "2026-12-17",
-  "hash": "cf59c8e6df0b"
+  "hash": "94794ff8dd1d"
  },
  "industries/professional-services.html": {
   "date": "2026-12-17",
-  "hash": "39d9644b0591"
+  "hash": "322e3cbdff60"
  },
  "industries/real-estate.html": {
   "date": "2026-12-17",
-  "hash": "1b71fe816126"
+  "hash": "d7fbf08057d7"
  },
  "insights/ai-agent-cost-uae.html": {
   "date": "2026-12-17",
-  "hash": "51a21a73f7e1"
+  "hash": "d60532a9f692"
  },
  "insights/ai-agent-vs-chatbot.html": {
-  "date": "2026-12-02",
-  "hash": "4a66d9ae7747"
+  "date": "2026-12-17",
+  "hash": "21fb5fad2695"
  },
  "insights/ai-data-protection-gcc.html": {
-  "date": "2026-12-02",
-  "hash": "fb027c993149"
+  "date": "2026-12-17",
+  "hash": "0a9c0e405a26"
  },
  "insights/ai-invoice-processing-sap.html": {
-  "date": "2026-12-02",
-  "hash": "c67095e76dbb"
+  "date": "2026-12-17",
+  "hash": "a573b0edcc2b"
  },
  "insights/ai-real-estate-dubai.html": {
-  "date": "2026-12-02",
-  "hash": "076b061eda32"
- },
- "insights/arabic-ai-chatbot-guide.html": {
-  "date": "2026-12-02",
-  "hash": "288b05fbe496"
+  "date": "2026-12-17",
+  "hash": "eda286eb7ea9"
  },
  "insights/choose-ai-automation-agency-dubai.html": {
-  "date": "2026-12-02",
-  "hash": "9fcd2fedbded"
+  "date": "2026-12-17",
+  "hash": "a9995cf112fe"
  },
  "insights/choose-software-development-company-dubai.html": {
-  "date": "2026-12-02",
-  "hash": "9675fe4bdfeb"
+  "date": "2026-12-17",
+  "hash": "f97d94d794a4"
  },
  "insights/index.html": {
   "date": "2026-12-17",
-  "hash": "be01408fed76"
+  "hash": "84312b9291ae"
  },
  "insights/software-development-cost-uae.html": {
-  "date": "2026-12-02",
-  "hash": "d036a92a9db5"
+  "date": "2026-12-17",
+  "hash": "ec9dd5fb9b43"
  },
  "insights/uae-e-invoicing-2027.html": {
-  "date": "2026-12-02",
-  "hash": "0ff2eb09b0c8"
+  "date": "2026-12-17",
+  "hash": "cd9ea787a15a"
  },
  "insights/whatsapp-ai-chatbot-business-uae.html": {
-  "date": "2026-12-02",
-  "hash": "cc5998c9659e"
+  "date": "2026-12-17",
+  "hash": "7c379e9ed7d9"
  },
  "insights/zatca-e-invoicing-phase-2.html": {
-  "date": "2026-12-02",
-  "hash": "9b57d7457d0b"
+  "date": "2026-12-17",
+  "hash": "7b2a5b4ffc42"
  },
  "legal-notice.html": {
-  "date": "2026-12-02",
-  "hash": "7b0a1fe0db87"
+  "date": "2026-12-17",
+  "hash": "d8e2a22b4a7e"
  },
  "locations/abu-dhabi.html": {
   "date": "2026-12-17",
-  "hash": "f3f3c9119bb5"
+  "hash": "51df7b1728ee"
  },
  "locations/bahrain.html": {
   "date": "2026-12-17",
-  "hash": "1f519c72f04a"
+  "hash": "94caf951ee58"
  },
  "locations/dubai.html": {
   "date": "2026-12-17",
-  "hash": "3c4510dfe55f"
+  "hash": "830a38610e1b"
  },
  "locations/index.html": {
   "date": "2026-12-17",
-  "hash": "213a95e55c11"
+  "hash": "e5026389ebe1"
  },
  "locations/kuwait.html": {
   "date": "2026-12-17",
-  "hash": "e5e7bb1098d2"
+  "hash": "811b3c04ff91"
  },
  "locations/oman.html": {
   "date": "2026-12-17",
-  "hash": "88a676f03579"
+  "hash": "592b4c9a7ab1"
  },
  "locations/qatar.html": {
   "date": "2026-12-17",
-  "hash": "a4f24ac4192c"
+  "hash": "3e894ad8316e"
  },
  "locations/saudi-arabia.html": {
   "date": "2026-12-17",
-  "hash": "20213d2edd0f"
+  "hash": "6f2623aa2efc"
  },
  "meet.html": {
-  "date": "2026-12-02",
-  "hash": "0138fa2249d3"
+  "date": "2026-12-17",
+  "hash": "f23f3576a2d5"
  },
  "pricing.html": {
-  "date": "2026-12-02",
-  "hash": "5ec4c796883a"
+  "date": "2026-12-17",
+  "hash": "ada105d8a445"
  },
  "privacy.html": {
-  "date": "2026-12-02",
-  "hash": "6aa6b6198fb8"
+  "date": "2026-12-17",
+  "hash": "6613c0570416"
  },
  "services/ai-agents.html": {
-  "date": "2026-12-02",
-  "hash": "07dbd6d9f04e"
+  "date": "2026-12-17",
+  "hash": "8066c4ef3518"
  },
  "services/custom-software.html": {
-  "date": "2026-12-02",
-  "hash": "0239fb095610"
+  "date": "2026-12-17",
+  "hash": "be0a64a8cbae"
  },
  "services/data-management.html": {
-  "date": "2026-12-02",
-  "hash": "2d87945c3aa2"
+  "date": "2026-12-17",
+  "hash": "ef6ac4554365"
  },
  "services/index.html": {
   "date": "2026-12-17",
-  "hash": "1057f7685a3c"
+  "hash": "df8c5c15c65f"
  },
  "services/mobile-apps.html": {
-  "date": "2026-12-02",
-  "hash": "18ee1ff1e518"
+  "date": "2026-12-17",
+  "hash": "d60f9a6d4af7"
  },
  "services/sap-integration.html": {
-  "date": "2026-12-02",
-  "hash": "4f72291a7554"
+  "date": "2026-12-17",
+  "hash": "84c9a44b22ff"
  },
  "services/workflow-automation.html": {
-  "date": "2026-12-02",
-  "hash": "b1aabb7c8392"
+  "date": "2026-12-17",
+  "hash": "98c90c39969d"
  },
  "solutions/ai-chatbot-development.html": {
   "date": "2026-12-17",
-  "hash": "cc6224f3036f"
+  "hash": "e32f2252cfa7"
  },
  "solutions/ai-consulting.html": {
   "date": "2026-12-17",
-  "hash": "c2d3f3edc0cb"
+  "hash": "1b1bf6eed444"
  },
  "solutions/ai-development.html": {
   "date": "2026-12-17",
-  "hash": "26169d523d45"
+  "hash": "16843f0416a6"
  },
  "solutions/ai-document-processing.html": {
   "date": "2026-12-17",
-  "hash": "9759e75c5015"
+  "hash": "6c641f09ce49"
  },
  "solutions/ai-knowledge-assistant.html": {
   "date": "2026-12-17",
-  "hash": "60ba812c7afa"
+  "hash": "b98f563ebb9c"
  },
  "solutions/ai-voice-agent.html": {
   "date": "2026-12-17",
-  "hash": "94a0ea7a4248"
- },
- "solutions/arabic-ai-chatbot.html": {
-  "date": "2026-12-17",
-  "hash": "8d4c212ed28c"
+  "hash": "cbc847a12287"
  },
  "solutions/index.html": {
   "date": "2026-12-17",
-  "hash": "e8566532bfa4"
+  "hash": "9922ca8668b1"
  },
  "solutions/software-development-dubai.html": {
   "date": "2026-12-17",
-  "hash": "f9aadd8965d1"
+  "hash": "15b2532a94f5"
  },
  "solutions/software-development-uae.html": {
   "date": "2026-12-17",
-  "hash": "0fb44684ab6f"
+  "hash": "57ed5678bbd8"
  },
  "solutions/whatsapp-ai-chatbot.html": {
   "date": "2026-12-17",
-  "hash": "9cfd7c8fb902"
+  "hash": "7eb8ea60b14f"
  },
  "thanks.html": {
-  "date": "2026-12-02",
-  "hash": "7a57ede6872e"
+  "date": "2026-12-17",
+  "hash": "65eaf0bc7b05"
  },
  "use-cases/construction.html": {
   "date": "2026-12-17",
-  "hash": "5d66484b5248"
+  "hash": "b9d443b9cb1a"
  },
  "use-cases/dashboard.html": {
   "date": "2026-12-17",
-  "hash": "c45723c995fa"
+  "hash": "fd4c79af8c33"
  },
  "use-cases/facility-management.html": {
   "date": "2026-12-17",
-  "hash": "018f3bf045c9"
+  "hash": "6d1c983997ea"
  },
  "use-cases/field-service.html": {
   "date": "2026-12-17",
-  "hash": "4f14833b2d8a"
+  "hash": "b08784608e77"
  },
  "use-cases/freight-forwarding.html": {
   "date": "2026-12-17",
-  "hash": "accb6958fef7"
+  "hash": "cfd8da28d946"
  },
  "use-cases/hr-tool.html": {
   "date": "2026-12-17",
-  "hash": "45b4fc36f1db"
+  "hash": "310e6794a870"
  },
  "use-cases/index.html": {
   "date": "2026-12-17",
-  "hash": "8ad883202fd9"
+  "hash": "8847b435c468"
  },
  "use-cases/project-billing.html": {
   "date": "2026-12-17",
-  "hash": "b144fa874cad"
+  "hash": "7f13ed6ac974"
  },
  "use-cases/real-estate.html": {
   "date": "2026-12-17",
-  "hash": "3a2cdad40c0f"
+  "hash": "195adde2b426"
  },
  "use-cases/vendor-management.html": {
   "date": "2026-12-17",
-  "hash": "d5fe7323dd25"
+  "hash": "3366dd195bbc"
  },
  "use-cases/workflow-management.html": {
   "date": "2026-12-17",
-  "hash": "44215c4f853d"
+  "hash": "ca28d12010da"
  }
 }
