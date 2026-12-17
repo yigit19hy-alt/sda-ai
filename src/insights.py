@@ -121,7 +121,7 @@ dict(slug="choose-software-development-company-dubai", date="2026-12-02",
        ("Should we choose a local or an offshore software company?", "Both can work. A company based in the UAE is easier to meet, contracts under local law and knows local requirements such as Arabic, VAT and data protection rules. What matters most is that you can talk directly to the people who build your software."),
        ("What should a software development contract include?", "Scope, fixed price or rates, timeline, what counts as accepted, ownership of code and data, confidentiality, hosting and support terms, and what happens if either side ends the project.")]),
 
-dict(slug="ai-agent-cost-uae", date="2026-11-11",
+dict(slug="ai-agent-cost-uae", date="2026-11-11", updated="2026-12-17",
   title="AI Agent Cost in the UAE: 2026 Prices in AED",
   meta="What AI agents, chatbots and automations cost in the UAE in 2026: typical prices in AED, what drives the price, running costs and how to start with a free pilot.",
   h1="How much does an AI agent cost in the UAE?",
@@ -169,6 +169,18 @@ dict(slug="ai-agent-cost-uae", date="2026-11-11",
 <li><b>Channel fees:</b> some channels charge per message. On WhatsApp, for example, Meta charges for certain template messages, while replies within the customer service window are free.</li>
 </ul>
 
+<h2>What does AI implementation cost for an SME in the UAE?</h2>
+<p>For a small or mid-sized company, a realistic first AI implementation is one agent or one automated process, not a company-wide programme. With the prices above, the first year looks like this:</p>
+<div class="tbl"><table>
+<thead><tr><th>Cost item</th><th>Amount</th></tr></thead>
+<tbody>
+<tr><td>Discovery call and pilot on your own data</td><td>Free</td></tr>
+<tr><td>Build of one AI agent, fixed price</td><td>AED 13,900</td></tr>
+<tr><td>Hosting and support, 12 months at AED 1,100</td><td>AED 13,200</td></tr>
+<tr><td><b>First year, excluding VAT and AI model usage</b></td><td><b>AED 27,100</b></td></tr>
+</tbody></table></div>
+<p>AI model usage comes on top and depends on volume. A second use case usually costs less than the first, because the connections to your systems and the hosting already exist. Compare the total with the working hours the process costs your team today: that comparison, not the technology, decides whether the implementation pays off.</p>
+
 <h2>How to keep the cost under control</h2>
 <ul>
 <li><b>Start with one use case.</b> Pick the task that costs your team the most hours and automate that first.</li>
@@ -178,7 +190,8 @@ dict(slug="ai-agent-cost-uae", date="2026-11-11",
 </ul>
 <p>Want a price for your case? <a href="{r}contact.html">Tell us about your process</a> and we propose a free pilot, followed by a fixed price.</p>
 """,
-  faq=[("How much does an AI chatbot cost in Dubai?", "A focused chatbot that answers from your documents typically starts around AED 13,900 for the build, excluding VAT, plus monthly running costs. Chatbots that take actions in your systems cost more."),
+  faq=[("What does AI implementation cost for a small company in the UAE?", "A first implementation with one AI agent costs about AED 27,100 in the first year with us: AED 13,900 for the build and AED 13,200 for twelve months of hosting and support, excluding VAT and AI model usage. The pilot before it is free."),
+       ("How much does an AI chatbot cost in Dubai?", "A focused chatbot that answers from your documents typically starts around AED 13,900 for the build, excluding VAT, plus monthly running costs. Chatbots that take actions in your systems cost more."),
        ("Is there a monthly fee for an AI agent?", "Yes, in most cases. You pay for hosting and support and for AI model usage by volume. Our operations plans start at AED 1,100 per month per company."),
        ("Can I test an AI agent before paying?", "Yes. We build a free pilot for one use case on your own example data. You only pay if you decide to go ahead."),
        ("Are AI agent prices in the UAE including VAT?", "Prices are usually quoted excluding the 5 % UAE VAT. Check each offer.")]),
